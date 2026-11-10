@@ -24,6 +24,24 @@
     "The default arithmetic below is the statutory ceiling, not a prediction. Article 11 says how much a developer may keep, not how much he will ask for, and the rules and procedures stipulated in this Article are considered part of public order, so a contract term that goes further does not rescue him."
   ],
   "whenToUse": "Whenever a developer offers you a choice of payment plans, and specifically at the moment the extended plan is quoted at a higher price than the front-loaded one, because that is the moment the arithmetic on this page stops agreeing with the brochure. Run it before you discuss price, because the structure is often worth more than the discount you were going to ask for, and because the plan you sign also fixes what both exits cost you if your circumstances change: what a termination forfeits under Article 11, and what an assignment has to clear before it returns you a dirham.",
+  "faqs": [
+    {
+      "q": "Is a Dubai post-handover payment plan really interest free?",
+      "a": "A post-handover plan quoted ten percent above the front-loaded plan is vendor finance at 7.35% a year on the money you defer."
+    },
+    {
+      "q": "How much can a Dubai developer keep if an off-plan buyer stops paying?",
+      "a": "Crossing 60% completion moves the ceiling from 25% to 40%, which on this unit is a move from AED 375,000 to AED 600,000."
+    },
+    {
+      "q": "How long does a Dubai developer have to refund an off-plan buyer after termination?",
+      "a": "Whatever is above the ceiling must be refunded within one year from the termination of the agreement, or within sixty (60) days from the date of resale of the unit, whichever is earlier."
+    },
+    {
+      "q": "Can a Dubai developer keep 30% of what was paid if work never started?",
+      "a": "What the new Article 11 says instead is that where the developer has not commenced work for any reason beyond his control, without negligence or omission on his part, or where the project is cancelled by a final reasoned decision of RERA, the Developer must refund all payments made by the purchasers."
+    }
+  ],
   "sources": [
     {
       "name": "Law No. (19) of 2020 amending Law No. (13) of 2008, Article 11",

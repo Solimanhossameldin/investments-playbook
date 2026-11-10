@@ -20,6 +20,20 @@
     "The developer or community may refuse short letting outright, in which case the holiday home half of this page is arithmetic about something the title deed does not permit. That restriction is established before a furnishing budget, not after."
   ],
   "whenToUse": "Before borrowing, before furnishing a unit for short letting, and once a year on everything already owned, because break-even occupancy is the number that converts a yield into a month count and a month count is the thing an owner can actually plan against.",
+  "faqs": [
+    {
+      "q": "How much is a holiday home permit in Dubai?",
+      "a": "The holiday home permit under Executive Council Resolution No. (49) of 2014 is AED 300 per bedroom, capped at AED 1,200 a year."
+    },
+    {
+      "q": "What nightly rate does a Dubai holiday home need before occupancy even matters?",
+      "a": "Below AED 534 a night the question of occupancy does not arise at all, and a forecast quoting a rate under that is answering a question the owner did not ask."
+    },
+    {
+      "q": "What mortgage rate can the rent on a Dubai apartment actually carry?",
+      "a": "The highest mortgage rate this unit's own rent can carry at 75% loan to value is 4.72%."
+    }
+  ],
   "sources": [
     {
       "name": "Central Bank of the UAE, Regulations Regarding Mortgage Loans (Circular No. 31/2013), Article 3, Important Ratios, consolidated version of 8 April 2020",

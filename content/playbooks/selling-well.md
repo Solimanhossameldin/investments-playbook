@@ -19,6 +19,20 @@
     "Ending a tenancy in order to sell with vacant possession requires twelve months of correctly served notice, so getting the procedure wrong costs a year rather than a fee."
   ],
   "whenToUse": "A year before you intend to sell, because the tenancy decision needs that long and the developer's NOC fee needs establishing before an asking price is set rather than after an offer is agreed.",
+  "faqs": [
+    {
+      "q": "How much do the Land Department and the bank charge a seller in Dubai?",
+      "a": "Everything the Land Department and the bank charge, added together, is AED 10,785."
+    },
+    {
+      "q": "Can a Dubai developer charge a fee when I resell my unit?",
+      "a": "Article 7 of Law No. (13) of 2008 provides that no master developer or sub-developer may charge any fees on the sale, resale or any other legal disposition of units which are completed or sold off-plan, except administrative costs the Land Department has approved."
+    },
+    {
+      "q": "What does a full round trip of buying and selling a Dubai apartment cost?",
+      "a": "The full round trip, in and out at the same price with a mortgage on both sides, is AED 145,788, or 9.72% of the price, which is 2.11 years of net rent on the same property."
+    }
+  ],
   "sources": [
     {
       "name": "Central Bank of the UAE, Amendments to Appendix 2 of the Regulations Regarding Bank Loans & Other Services Offered to Individual Customers",

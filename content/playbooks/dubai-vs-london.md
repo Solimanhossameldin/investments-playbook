@@ -22,6 +22,20 @@
     "Mortgage interest on a UK letting is relieved as a basic rate reduction of the tax bill, not deducted from profit, which is worse for a leveraged higher rate owner and is not modelled here. Corporate ownership changes both sides and needs an adviser."
   ],
   "whenToUse": "Before comparing a London yield with a Dubai yield, which are not the same kind of number until both have been through entry costs and the owner's tax. Before assuming a Dubai address makes Dubai rent tax free, which depends on where you are tax resident, not where you live most of the year. And before 6 April 2027, when UK property income rates rise by two points.",
+  "faqs": [
+    {
+      "q": "What does a London flat yield after UK tax for someone living in Dubai?",
+      "a": "For someone who lives in Dubai, a London flat bought at the London average price keeps 2.42% of what it cost after UK tax this year, and 2.36% from April 2027."
+    },
+    {
+      "q": "How do Dubai buying costs compare with the cost of buying in London?",
+      "a": "In Dubai the Land Department's registration fee is 4% and the whole acquisition stack, agency commission and trustee included, is 6.41% of the price."
+    },
+    {
+      "q": "What are the UK tax rates on rental income from April 2027?",
+      "a": "From 6 April 2027 the rates on property income go up by two points: \"22% at the property basic rate, 42% at the property higher rate, and 47% at the property additional rate for 2027 to 2028\"."
+    }
+  ],
   "sources": [
     {
       "name": "HM Revenue and Customs, Stamp Duty Land Tax: residential property rates",
