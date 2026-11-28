@@ -11,6 +11,7 @@ const month = (iso) =>
   });
 
 const pc = (n) => `${n > 0 ? "+" : ""}${n.toFixed(1)}%`;
+const ab = (n) => `${Math.abs(n).toFixed(1)}%`;
 const money = (n) => `AED ${Math.round(n).toLocaleString("en-AE")}`;
 
 export function priceIndexPage({ site, data, a }) {
@@ -48,9 +49,38 @@ export function priceIndexPage({ site, data, a }) {
     <td style="text-align:right;font-variant-numeric:tabular-nums">${pc(l.villa)}</td>
   </tr>`;
 
+  /* The questions people put to a search engine about this chart, answered
+     from the series itself. Every figure is computed from the data on each
+     build, and the same text is printed on the page and declared in the
+     FAQPage markup, so the two cannot say different things. */
+  const faqs = [
+    {
+      q: "How much have Dubai property prices risen since 2011?",
+      a: `On the official Dubai Land Department residential sale index, prices rose ${ab(a.legs.whole.all)} across all residential property over the ${a.months} months from ${month(a.first)} to ${stops}: ${pc(a.legs.whole.flat)} for flats and ${pc(a.legs.whole.villa)} for villas.`,
+    },
+    {
+      q: "Did Dubai property prices fall after 2015?",
+      a: `Yes. The index peaked in ${month(a.peak.date)}, fell ${ab(a.legs.slide.all)} to its low in ${month(a.trough.date)}, and did not close above the ${month(a.peak.date).split(" ")[1]} peak again until ${month(a.recovered.date)}, ${a.recovered.months} months later.`,
+    },
+    {
+      q: "Have flats or villas done better in Dubai?",
+      a: `Over the whole series flats did, ${pc(a.legs.whole.flat)} against ${pc(a.legs.whole.villa)} for villas. Villas fell harder in the slide, ${ab(a.legs.slide.villa)} against ${ab(a.legs.slide.flat)}, and rose by about the same in the surge, ${ab(a.legs.surge.villa)} against ${ab(a.legs.surge.flat)}.`,
+    },
+    {
+      q: "Is there an official Dubai property price chart after 2024?",
+      a: `Not in the open data. The Dubai Land Department's published residential sale index ends in ${stops}, and this chart stops there rather than extending or forecasting it. For a current price on a specific property, ask for a valuation.`,
+    },
+  ];
+  const faqHtml = `<div class="section-head" style="margin-top:44px;margin-bottom:8px">
+    <h2>Questions people ask about Dubai property prices</h2>
+  </div>
+  <div style="max-width:var(--prose)">
+    ${faqs.map((f) => `<h3 style="font-size:1.1rem;margin:22px 0 6px">${esc(f.q)}</h3>\n    <p>${esc(f.a)}</p>`).join("\n    ")}
+  </div>`;
+
   const body = `<section class="band"><div class="wrap">
   <div class="section-head" style="margin-bottom:8px">
-    <p class="eyebrow">Free, ungated, and meant to be linked to</p>
+    <p class="eyebrow">Dubai property prices: chart and trend, ${a.first.slice(0, 4)} to ${data.coverageTo.slice(0, 4)}</p>
     <h1>Dubai took seven years to get back to its 2015 price</h1>
     <p>The official Dubai Land Department residential sale index, ${a.months} consecutive months from ${month(a.first)} to ${stops}. Every brokerage in this city sells Dubai on the surge that ended this series. Far fewer mention the ${a.recovered.months} months in front of it.</p>
   </div>
@@ -93,6 +123,8 @@ export function priceIndexPage({ site, data, a }) {
     <p>At the end of the series the average recorded price was ${money(a.lastPrices.all)} across all residential property, ${money(a.lastPrices.flat)} for flats and ${money(a.lastPrices.villa)} for villas.</p>
   </div>
 
+  ${faqHtml}
+
   <div class="section-head" style="margin-top:44px;margin-bottom:8px">
     <h2>Method</h2>
   </div>
@@ -122,11 +154,16 @@ export function priceIndexPage({ site, data, a }) {
 </div></section>`;
 
   return {
-    title: pageTitle(`Dubai property prices 2011 to 2024, the official DLD index`, site.name),
-    description: `The DLD residential sale index, ${a.months} months to ${stops}. Prices took ${a.recovered.months} months to recover the 2015 peak. Flats ${pc(a.legs.whole.flat)}, villas ${pc(a.legs.whole.villa)}.`,
+    title: pageTitle(`Dubai property prices chart and trend, official DLD index`, site.name),
+    description: `Dubai property prices chart from the official DLD index, ${month(a.first)} to ${stops}: ${pc(a.legs.whole.all)} overall, a ${month(a.peak.date).split(" ")[1]} peak that took ${a.recovered.months} months to regain, flats ${pc(a.legs.whole.flat)}.`,
     path: "/dubai-price-index/",
     body,
     jsonld: [
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      },
       {
         "@context": "https://schema.org",
         "@type": "Dataset",
