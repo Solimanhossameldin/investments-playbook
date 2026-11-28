@@ -685,7 +685,9 @@ export function playbookPage({ site, pb, calcName, related = [], briefs = [], li
     : [];
 
   return {
-    title: pageTitle(copy(pb.title), site.name),
+    // seoTitle, where a playbook has one, is written for the query the page
+    // already ranks on; the H1 and every card keep the library title.
+    title: pageTitle(copy(pb.seoTitle || pb.title), site.name),
     description: copy(pb.summary),
     path: `/playbooks/${pb.slug}/`,
     crumb: copy(pb.title),

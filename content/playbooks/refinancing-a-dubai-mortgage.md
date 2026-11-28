@@ -3,6 +3,7 @@
   "order": 44.5,
   "slug": "refinancing-a-dubai-mortgage",
   "title": "Refinancing a Dubai mortgage",
+  "seoTitle": "Refinance a mortgage in Dubai, UAE: costs and break-even",
   "category": "property",
   "tier": 1,
   "calculator": "net-rental-yield",
