@@ -580,13 +580,30 @@ function tellPhone(form, message) {
       el.addEventListener("click", close);
     });
 
-    opener = document.activeElement;
-    pop.hidden = false;
-    document.body.classList.add("pop-open");
-    document.addEventListener("keydown", onKey);
-    try { localStorage.setItem(KEY, "1"); } catch (e) {}
-    var firstField = pop.querySelector("input, select");
-    if (firstField) firstField.focus({ preventScroll: true });
+    // Opened on intent, not on arrival: once the reader has scrolled half the
+    // page or stayed thirty seconds. A dialog over the first screen is the
+    // interstitial Google demotes on mobile, and it asks for an email before
+    // the page has earned one.
+    var shown = false;
+    function open() {
+      if (shown) return;
+      shown = true;
+      window.removeEventListener("scroll", onScroll);
+      clearTimeout(timer);
+      opener = document.activeElement;
+      pop.hidden = false;
+      document.body.classList.add("pop-open");
+      document.addEventListener("keydown", onKey);
+      try { localStorage.setItem(KEY, "1"); } catch (e) {}
+      var firstField = pop.querySelector("input, select");
+      if (firstField) firstField.focus({ preventScroll: true });
+    }
+    function onScroll() {
+      var h = document.documentElement.scrollHeight - window.innerHeight;
+      if (h > 0 && window.scrollY / h >= 0.5) open();
+    }
+    var timer = setTimeout(open, 30000);
+    window.addEventListener("scroll", onScroll, { passive: true });
   })();
 
   /* ================= CALCULATORS ================= */

@@ -31,32 +31,32 @@
   /* Business-press palette: black page furniture, one red, Georgia headlines.
      The variable names are inherited from the first edition of this site, so
      --gold now carries the accent red rather than a metallic. */
-  --ink: #171717;
-  --ink-deep: #000000;
-  --ink-soft: #262626;
-  --gold: #dc0000;
-  --gold-muted: #b00000;
+  --ink: #0B1220;
+  --ink-deep: #070C17;
+  --ink-soft: #111A2E;
+  --gold: #4338CA;
+  --gold-muted: #3730A3;
   /* The brand red clears AA on paper at 5.01 and fails on the dark surfaces:
      3.45 on the ticker and 4.04 on black, and the muted red used for the
      footer attribution link came to 2.85. This is the same hue lifted until
      it is legible on ink, for links sitting on dark ground only. */
-  --gold-on-dark: #ff4d4d;
-  --gold-wash: rgba(236, 229, 192, 0.55);
-  --cream: #ece5c0;
-  --blue: #007ac8;
+  --gold-on-dark: #A5B4FC;
+  --gold-wash: rgba(224, 231, 255, 0.6);
+  --cream: #E0E7FF;
+  --blue: #4338CA;
   --ivory: #ffffff;
-  --paper: #fbfbf9;
-  --slate: #171717;
-  --muted: #6b6b6b;
-  --muted-dark: #a8a8a8;
-  --pos: #0e7c70;
-  --neg: #dc0000;
+  --paper: #F6F7F9;
+  --slate: #0B1220;
+  --muted: #4B5563;
+  --muted-dark: #94A3B8;
+  --pos: #047857;
+  --neg: #B91C1C;
   --hair-dark: rgba(255, 255, 255, 0.16);
-  --hair-light: #e3e3e1;
-  --wrap: 1180px;
+  --hair-light: #E5E7EB;
+  --wrap: 1240px;
   --prose: 68ch;
-  --r: 2px;
-  --serif: Georgia, "Times New Roman", serif;
+  --r: 14px;
+  --serif: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 }
@@ -174,7 +174,7 @@ main:focus { outline: none; }
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 .btn--solid { background: var(--gold); color: #ffffff; }
-.btn--solid:hover { background: #b00000; border-color: #b00000; }
+.btn--solid:hover { background: #3730A3; border-color: #3730A3; }
 .btn--ghost { background: transparent; color: var(--gold-muted); }
 .band--ink .btn--ghost { color: var(--gold); }
 .btn--ghost:hover { background: var(--gold-wash); }
@@ -617,7 +617,7 @@ body.pop-open { overflow: hidden; }
   --e-soft: cubic-bezier(0.4, 0, 0.2, 1);
   --scene: 1100px;
   --lift: 0 22px 48px -26px rgba(6, 14, 26, 0.5), 0 3px 10px -6px rgba(6, 14, 26, 0.22);
-  --lift-gold: 0 24px 54px -28px rgba(220, 0, 0, 0.30), 0 2px 10px -6px rgba(6, 14, 26, 0.4);
+  --lift-gold: 0 24px 54px -28px rgba(67, 56, 202, 0.30), 0 2px 10px -6px rgba(6, 14, 26, 0.4);
 }
 
 /* ---------- page entrance ---------- */
@@ -652,8 +652,8 @@ main { animation: page-in 0.55s var(--e-out) both; }
   content: ""; position: absolute; left: -25%; right: -25%; bottom: -10%; height: 78%;
   pointer-events: none; opacity: 0.55; z-index: 0;
   background-image:
-    linear-gradient(rgba(220, 0, 0, 0.09) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(220, 0, 0, 0.09) 1px, transparent 1px);
+    linear-gradient(rgba(67, 56, 202, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(67, 56, 202, 0.09) 1px, transparent 1px);
   background-size: 70px 70px;
   transform: perspective(520px) rotateX(66deg);
   transform-origin: 50% 100%;
@@ -682,7 +682,7 @@ main { animation: page-in 0.55s var(--e-out) both; }
   position: absolute; inset: -25% -12%; z-index: 0; pointer-events: none;
   background:
     radial-gradient(34% 42% at 78% 44%, rgba(255, 255, 255, 0.07), transparent 66%),
-    radial-gradient(40% 46% at 18% 78%, rgba(220, 0, 0, 0.10), transparent 62%),
+    radial-gradient(40% 46% at 18% 78%, rgba(67, 56, 202, 0.10), transparent 62%),
     radial-gradient(30% 36% at 52% 6%, rgba(255, 255, 255, 0.04), transparent 70%);
   animation: drift 26s var(--e-soft) infinite alternate;
 }
@@ -748,7 +748,7 @@ a.card:hover .card__f { transform: translateZ(16px); color: var(--gold); }
 .ticker--run:hover .ticker__track, .ticker--run:focus-within .ticker__track { animation-play-state: paused; }
 @keyframes tkm { from { transform: translate3d(0, 0, 0); } to { transform: translate3d(-50%, 0, 0); } }
 .tk { transition: background 0.35s var(--e-out); }
-.tk:hover { background: rgba(220, 0, 0, 0.09); }
+.tk:hover { background: rgba(67, 56, 202, 0.09); }
 .tk__v { transition: color 0.3s; }
 .tk:hover .tk__v { color: var(--gold); }
 .ticker--run .ticker__meta { background: var(--ink); position: relative; z-index: 2; }
@@ -789,7 +789,7 @@ a.card:hover .card__f { transform: translateZ(16px); color: var(--gold); }
   0%   { opacity: 0.35; transform: translate3d(0, 7px, 0) scale(0.95); }
   100% { opacity: 1; transform: none; }
 }
-.res--hero .res__v { text-shadow: 0 0 26px rgba(220, 0, 0, 0.22); }
+.res--hero .res__v { text-shadow: 0 0 26px rgba(67, 56, 202, 0.22); }
 
 /* ---------- the document cover ---------- */
 .doc-cover h1 { perspective: 800px; }
@@ -851,8 +851,8 @@ h1, h2, h3, h4, h5, h6 { letter-spacing: -0.018em; line-height: 1.1; }
   content: ""; position: absolute; left: 0; top: 50%; width: 20px; height: 2px;
   background: var(--gold); transform: translateY(-50%);
 }
-.band--ink .eyebrow, .band--ink-deep .eyebrow { color: #ff4d4d; }
-.band--ink .eyebrow::before, .band--ink-deep .eyebrow::before { background: #ff4d4d; }
+.band--ink .eyebrow, .band--ink-deep .eyebrow { color: #A5B4FC; }
+.band--ink .eyebrow::before, .band--ink-deep .eyebrow::before { background: #A5B4FC; }
 .beat__l { color: var(--gold); letter-spacing: 0.16em; }
 
 /* ---------- colours that only work on the surface they were chosen for ----------
@@ -910,12 +910,12 @@ h1, h2, h3, h4, h5, h6 { letter-spacing: -0.018em; line-height: 1.1; }
 .ftr h2::before, .ftr h3::before, .ftr h4::before { content: ""; position: absolute; top: 0; left: 0; width: 22px; height: 2px; background: var(--gold); }
 
 /* ---------- the matrix reads as a chart, not a lightbox ---------- */
-.q__k { color: #ff4d4d; }
+.q__k { color: #A5B4FC; }
 .matrix-y, .matrix-x { color: #8c8c8c; }
 
 /* ---------- calculator ---------- */
 .res--hero { border-top-color: var(--gold); border-top-width: 2px; }
-.res--hero .res__l { color: #ff4d4d; }
+.res--hero .res__l { color: #A5B4FC; }
 
 /* ---------- the Playbook document cover ---------- */
 .doc-cover h1 { font-weight: 400; font-size: clamp(2.6rem, 7vw, 4.6rem); }
@@ -945,7 +945,7 @@ h1, h2, h3, h4, h5, h6 { letter-spacing: -0.018em; line-height: 1.1; }
 .hbx__v { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: 17px; color: #ffffff; }
 .hbx__c { font-family: var(--mono); font-size: 11.5px; min-width: 62px; text-align: right; }
 .hero__box-f { margin: 16px 0 0; font-size: 11.5px; line-height: 1.6; color: #8c8c8c; }
-.hero__box-f a { color: #ff4d4d; }
+.hero__box-f a { color: #A5B4FC; }
 @media (max-width: 980px) {
   .hero--plain .hero__cols { grid-template-columns: 1fr; gap: 44px; }
 }
@@ -1416,3 +1416,92 @@ h1, h2, h3, h4, h5, h6 { letter-spacing: -0.018em; line-height: 1.1; }
   max-width:var(--prose);
 }
 .qlead::after{content:none}
+
+
+/* ==========================================================================
+   Fintech edition, 29 November 2026.
+   Light ground, one indigo accent, rounded cards, Inter throughout with tight
+   bold headlines. Layered over the base stylesheet so every template keeps its
+   structure: this block changes how the site looks, not what it says.
+   ========================================================================== */
+body { background: #F6F7F9; }
+h1, h2, h3, .brief-title { font-family: var(--sans); font-weight: 700; letter-spacing: -0.02em; }
+
+/* Header: white bar, five items, one solid call to action */
+.hdr { background: #FFFFFF; border-bottom: 1px solid #E5E7EB; box-shadow: none; }
+.hdr .mark, .hdr .mark b { color: #0B1220; }
+.hdr .mark b { color: var(--gold); }
+.nav a { color: #374151; font-weight: 500; border-radius: 10px; padding: 8px 14px; }
+.nav a:hover { background: #F3F4F6; color: #0B1220; }
+.nav a[aria-current="page"] { background: #EEF2FF; color: #3730A3; }
+.hdr__cta { border-radius: 12px; }
+.burger { color: #0B1220; }
+
+/* Ticker: slim, light, the six that matter visible */
+.ticker { background: #FBFBFC; border-bottom: 1px solid #EEF0F3; color: #0B1220; }
+.ticker .tk__l { color: #6B7280; }
+.ticker .tk__v { color: #0B1220; }
+.ticker__meta, .ticker__meta a { color: #6B7280; }
+@media (min-width: 900px) { .ticker .tk:nth-child(n+7) { display: none; } }
+
+/* Buttons */
+.btn { border-radius: 12px; font-weight: 600; letter-spacing: 0; text-transform: none; }
+.btn--solid { background: var(--gold); border-color: var(--gold); color: #FFFFFF; }
+.btn--solid:hover { background: var(--gold-muted); border-color: var(--gold-muted); color: #FFFFFF; }
+.btn--ghost { background: #FFFFFF; border: 1px solid #D1D5DB; color: #0B1220; }
+.btn--ghost:hover { border-color: var(--gold); color: var(--gold-muted); }
+.band--ink .btn--ghost, .ftr .btn--ghost { background: transparent; color: #FFFFFF; border-color: rgba(255,255,255,0.35); }
+
+/* Hero: light, two columns, the yield card on the right */
+.hero.band--ink { background: #F6F7F9; color: #0B1220; }
+.hero.band--ink::before, .hero__glow { display: none; }
+.hero.hero--plain { border-bottom: 0; }
+.hero h1 { color: #0B1220; font-weight: 700; letter-spacing: -0.03em; }
+.hero .eyebrow { display: inline-block; background: #EEF2FF; color: #3730A3; border-radius: 999px; padding: 6px 12px; font-size: 13px; letter-spacing: 0; text-transform: none; font-weight: 600; }
+.hero .hero__sub { color: #4B5563; }
+.hero .btn--ghost { background: #FFFFFF; color: #0B1220; border-color: #D1D5DB; }
+.hero .stat__v { color: #0B1220; }
+.hero .stat__c { color: #4B5563; }
+.hero__card { background: #FFFFFF; border: 1px solid #E5E7EB; border-top: 1px solid #E5E7EB; border-radius: 24px; padding: 26px; box-shadow: 0 24px 48px -28px rgba(11,18,32,0.35); color: #0B1220; }
+.hero__card .hero__box-h { color: #0B1220; font-weight: 600; font-size: 15px; letter-spacing: 0; text-transform: none; margin: 0 0 16px; }
+.hbar { margin-bottom: 14px; }
+.hbar__row { display: flex; justify-content: space-between; gap: 12px; font-size: 14px; color: #4B5563; margin-bottom: 6px; }
+.hbar__v { font-family: var(--mono); color: #0B1220; font-weight: 500; }
+.hbar__track { height: 12px; border-radius: 8px; background: #F3F4F6; }
+.hbar__fill { height: 12px; border-radius: 8px; }
+.hbar--muted { background: #CBD5E1; } .hbar--mid { background: #A5B4FC; } .hbar--strong { background: var(--gold); }
+.hero__big { margin: 20px 0 6px; padding: 14px 16px; border-radius: 16px; background: #F6F7F9; font-size: 14px; color: #4B5563; line-height: 1.45; }
+.hero__big span { display: block; font-size: 38px; font-weight: 700; color: var(--gold); letter-spacing: -0.02em; line-height: 1.1; }
+.hero__card .hero__box-f a { color: var(--gold-muted); font-weight: 600; }
+
+/* Dark bands stay, in navy */
+.band--ink { background: #0B1220; }
+.band--ink-deep { background: #070C17; }
+.band--paper { background: #FFFFFF; }
+
+/* Cards and boxes: rounded, hairline, white */
+.card, .tile, .calc, .gate__box, .path, .pb-card, .lead, .author, .faq details, .box {
+  border-radius: 18px;
+}
+.author { background: #FFFFFF; border: 1px solid #E5E7EB; padding: 28px; }
+.author__img { border-radius: 50%; background: #E0E7FF; color: #3730A3; }
+input, select, textarea { border-radius: 12px !important; }
+details { border-radius: 14px; }
+
+/* Footer */
+.ftr { background: #0B1220; }
+
+/* Hero stats: white tiles on the light hero */
+.hero .stats { border: 0; gap: 12px; }
+.hero .stat { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; padding: 20px 22px; }
+.hero .stat__v { color: #0B1220; font-weight: 700; }
+.hero .stat__c { color: #4B5563; letter-spacing: 0; text-transform: none; font-size: 13px; }
+.hero .eyebrow::before { display: none; }
+.hdr .mark { font-weight: 700; letter-spacing: -0.01em; text-transform: none; }
+.ticker__meta { background: transparent; }
+.pop__panel { border-radius: 24px; }
+.hdr .nav a { text-transform: none; letter-spacing: 0; font-size: 15px; }
+.hdr .nav a::after { display: none; }
+.ticker--run .ticker__meta { background: #FBFBFC; }
+.ticker__meta a { color: var(--gold-muted); }
+.res--hero .res__v, .band--ink .res__v, .calc__out .res__v { color: #C7D2FE; }

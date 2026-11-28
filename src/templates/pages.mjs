@@ -2,6 +2,7 @@ import { esc, copy, md, inlineLinks, plainLinks, fmt, pct, dir, glyph, gst, brie
 import { leadBand, authorBand, briefForm, captureBlock } from "./layout.mjs";
 import BRIEF_FRAMEWORKS from "../../content/brief-frameworks.mjs";
 import { playbookCharts } from "../playbookcharts.mjs";
+import { yields as heroYields } from "../acquisition.mjs";
 
 /* A photograph carries its own provenance, for the same reason every figure
    does. The credit line is not decoration and not a courtesy to the
@@ -166,35 +167,36 @@ export function home({ site, market, brief, briefs = [], playbooks, calculators,
   const boxRows = boxOrder
     .map((sym) => (market.quotes || []).find((q) => q.symbol === sym))
     .filter(Boolean);
-  const heroBox =
-    site.heroGlobe === false && boxRows.length
-      ? `<aside class="hero__box rise" aria-label="Selected market figures">
-    <p class="hero__box-h">Today's figures</p>
-    ${boxRows
+  // The hero card is the site's argument in three numbers, computed by the
+  // same acquisition model the net rental yield playbook publishes, so the
+  // homepage can never print a figure the page behind it does not.
+  const hy = heroYields();
+  const hpct = (v) => Number(v).toFixed(2) + "%";
+  const heroBox = `<aside class="hero__box hero__card rise" aria-label="Net rental yield on the illustrative Dubai apartment">
+    <p class="hero__box-h">The illustrative Dubai one bedroom</p>
+    ${[
+      ["Gross, on the price (the listing)", hy.gross, "hbar--muted"],
+      ["Net of running costs", hy.onPrice, "hbar--mid"],
+      ["Net, on what you actually paid", hy.net, "hbar--strong"],
+    ]
       .map(
-        (q) => `<div class="hbx" data-sym="${esc(q.symbol)}">
-      <span class="hbx__l">${esc(q.label)}</span>
-      <span class="hbx__v" data-live-v>${q.unit === "%" ? fmt(q.value, 2) + "%" : fmt(q.value, q.value < 10 ? 4 : 2)}</span>
-      <span class="hbx__c ${q.changePct === null || q.changePct === undefined ? "flat" : dir(q.changePct)}" data-live-c>${
-        q.changePct === null || q.changePct === undefined ? "n/a" : glyph(q.changePct) + " " + pct(q.changePct)
-      }</span>
-    </div>`
+        ([l, v, c]) => `<div class="hbar"><div class="hbar__row"><span>${l}</span><span class="hbar__v">${hpct(v)}</span></div><div class="hbar__track"><div class="hbar__fill ${c}" style="width:${Math.round((v / hy.gross) * 100)}%"></div></div></div>`
       )
       .join("")}
-    <p class="hero__box-f">Every figure named and timestamped on the <a href="/data/">data page</a>.</p>
-  </aside>`
-      : "";
+    <p class="hero__big"><span>${hpct(hy.net)}</span> reaches your account, not the ${hpct(hy.gross)} in the listing.</p>
+    <p class="hero__box-f"><a href="/calculators/net-rental-yield/">Run it on your property &rarr;</a></p>
+  </aside>`;
 
   const body = `
 <section class="band band--ink hero${site.heroGlobe === false ? " hero--plain" : ""}"><div class="wrap">
   <div class="hero__cols">
   <div>
-  <p class="eyebrow rise">Global markets and property</p>
-  <h1 class="rise">${esc(site.tagline)}</h1>
-  <p class="hero__sub rise">${esc(copy(site.description))} Read it in three minutes. Free.</p>
+  <p class="eyebrow rise">Property &middot; Markets &middot; Crypto &middot; Portfolio &middot; Tax</p>
+  <h1 class="rise">Know your real return before you invest.</h1>
+  <p class="hero__sub rise">${esc(site.tagline)} ${esc(copy(site.description))} Free.</p>
   <div class="btn-row rise">
-    <a class="btn btn--solid" href="#today">Read today's brief</a>
-    <a class="btn btn--ghost" href="#playbook">Get the Playbook</a>
+    <a class="btn btn--solid" href="/calculators/net-rental-yield/">Calculate my net yield</a>
+    <a class="btn btn--ghost" href="/playbooks/">Browse the playbooks</a>
   </div>
   </div>
   ${heroBox}

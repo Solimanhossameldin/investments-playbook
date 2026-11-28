@@ -5,8 +5,8 @@
   "tagline": "The arithmetic behind every investment decision.",
   "description": "A daily brief on global markets and property, a library of the frameworks that actually work, and the calculators that turn them into your number.",
   "author": {
-    "name": "Soliman Hossam Eldin",
-    "role": "Head of Sales and Marketing, OneLink Properties, Dubai",
+    "name": "Soliman Hossameldin",
+    "role": "Founder, Investments Playbook, Dubai",
     "years": "13+ years in UAE real estate",
     "initials": "SH",
     "linkedin": "https://www.linkedin.com/in/solimanhossameldin",
@@ -38,18 +38,6 @@
   "attribution": "Market figures on this site come from FRED at the Federal Reserve Bank of St. Louis, carrying series published by the U.S. Treasury, the Federal Reserve Board, the Bureau of Labor Statistics, the Energy Information Administration and Freddie Mac, plus ExchangeRate-API, gold-api.com and Kraken. Every figure carries its own source and timestamp.",
   "nav": [
     {
-      "href": "/brief/",
-      "label": "The Brief"
-    },
-    {
-      "href": "/wire/",
-      "label": "The Wire"
-    },
-    {
-      "href": "/communities/",
-      "label": "Communities"
-    },
-    {
       "href": "/playbooks/",
       "label": "Playbooks"
     },
@@ -58,20 +46,16 @@
       "label": "Calculators"
     },
     {
-      "href": "/glossary/",
-      "label": "Glossary"
-    },
-    {
-      "href": "/chartbook/",
-      "label": "Chartbook"
+      "href": "/communities/",
+      "label": "Communities"
     },
     {
       "href": "/data/",
-      "label": "Market Data"
+      "label": "Markets"
     },
     {
-      "href": "/about/",
-      "label": "About"
+      "href": "/brief/",
+      "label": "Daily brief"
     }
   ],
   "heroGlobe": false,

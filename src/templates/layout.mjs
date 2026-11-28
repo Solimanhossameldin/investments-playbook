@@ -69,7 +69,7 @@ export function header(site, path) {
   return `<header class="hdr"><div class="wrap hdr__in">
   <a class="mark" href="/">Investments <b>Playbook</b></a>
   <nav class="nav" id="nav">${site.nav.map((n) => `<a href="${n.href}"${cur(n.href)}>${esc(n.label)}</a>`).join("")}</nav>
-  <a class="btn btn--ghost btn--sm" href="/#playbook">Get the Playbook</a>
+  <a class="btn btn--solid btn--sm hdr__cta" href="/#playbook">Get the free Playbook</a>
   <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">≡</button>
 </div></header>`;
 }
@@ -340,6 +340,9 @@ export function footer(site) {
       <li><a href="/contact/">Contact</a></li>
       ${whatsappUrl(site) ? `<li><a href="${esc(whatsappUrl(site))}" rel="noopener">WhatsApp</a></li>` : ""}
       <li><a href="/record/">The Record</a></li>
+      <li><a href="/wire/">The Wire</a></li>
+      <li><a href="/glossary/">Glossary</a></li>
+      <li><a href="/chartbook/">Chartbook</a></li>
       <li><a href="/data/">Market data</a></li>
       <li><a href="/dubai-price-index/">Dubai price index</a></li>
       <li><a href="/dubai-property-law/">Dubai property law</a></li>
