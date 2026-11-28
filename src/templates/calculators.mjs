@@ -76,6 +76,8 @@ export const CALCULATORS = [
     name: "Rent versus Buy",
     category: "Property",
     blurb: "The unrecoverable cost of owning against the unrecoverable cost of renting.",
+    seoTitle: "Rent vs buy calculator: find your break-even year",
+    seoDescription: "Rent vs buy calculator for any city: set price, rent, mortgage rate, property tax and growth, and see the year owning beats renting. Free, no sign-up, nothing leaves your browser.",
     playbook: "rent-vs-buy",
     intro:
       "Rent is not money down the drain and a mortgage payment is not saving. The only fair comparison is unrecoverable cost against unrecoverable cost: the rent you pay, against the costs of owning that you never get back. Everything else is a transfer between your own pockets.",
@@ -407,11 +409,14 @@ export function calcPage({ site, calc, counts }) {
 ${leadBand(site, counts)}`;
 
   return {
-    title: pageTitle(`${calc.name} calculator`, site.name),
+    // seoTitle and seoDescription exist for the calculator a search engine
+    // already ranks: they are written for the query people actually type,
+    // where the name and blurb are written for the library page.
+    title: pageTitle(calc.seoTitle || `${calc.name} calculator`, site.name),
     // The blurb alone is a fragment on some of these. The second sentence
     // is true of every calculator on the site and is the thing people
     // actually want to know before typing a number into one.
-    description: `${copy(calc.blurb)} Free, and nothing you enter leaves your browser.`,
+    description: calc.seoDescription || `${copy(calc.blurb)} Free, and nothing you enter leaves your browser.`,
     path: `/calculators/${calc.slug}/`,
     crumb: calc.name,
     body,
