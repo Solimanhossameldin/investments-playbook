@@ -226,7 +226,7 @@ ${
 }
 
 <section class="band" id="today"><div class="wrap">
-  <p class="eyebrow rise">Today's brief</p>
+  <p class="eyebrow rise">${cad.live ? "Today's brief" : "The latest brief"}</p>
   <div class="rise">${briefBlock}</div>
 </div></section>
 
