@@ -609,7 +609,10 @@ function adminPage() {
       document.getElementById("csv").onclick=function(){
         var head=["email","name","intent","group","phone","country","joined","status"];
         var csv=[head.join(",")].concat(rows.map(function(r){
-          return head.map(function(k){return '"'+String(r[k]==null?"":r[k]).replace(/"/g,'""')+'"';}).join(",");
+          // Anyone can fill in the public form, so a lead's name can be a
+          // spreadsheet formula. A leading quote makes Excel and Sheets show
+          // it as text instead of running it when the file is opened.
+          return head.map(function(k){var v=String(r[k]==null?"":r[k]);if(/^[=+\\-@\\t\\r]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"';}).join(",");
         })).join("\\n");
         var a=document.createElement("a");
         a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));
@@ -793,6 +796,14 @@ export default {
     if (path === "/api/save") {
       if (!session) return json({ error: "Not signed in" }, 401);
       if (request.method !== "POST") return json({ error: "Use POST" }, 405);
+      // The SameSite cookie still travels from any *.investmentsplaybook.com
+      // page, because subdomains count as the same site. Only this admin's
+      // own page may publish, and only as JSON, which a plain cross-page
+      // form cannot send.
+      if (request.headers.get("origin") !== url.origin) return json({ error: "Wrong origin" }, 403);
+      if (!(request.headers.get("content-type") || "").toLowerCase().startsWith("application/json")) {
+        return json({ error: "Send JSON" }, 415);
+      }
       let payload;
       try { payload = await request.json(); } catch { return json({ error: "That was not valid JSON" }, 400); }
 
