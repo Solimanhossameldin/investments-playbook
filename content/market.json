@@ -1,80 +1,80 @@
 {
- "asOf": "2026-12-04T10:37:29.703Z",
+ "asOf": "2026-12-05T02:52:21.684Z",
  "quotes": [
   {
    "symbol": "us-2y",
    "label": "US 2Y Treasury",
    "category": "rate",
    "value": 4.86,
-   "changeAbs": 0.02,
-   "changePct": 0.41,
+   "changeAbs": 0,
+   "changePct": 0,
    "unit": "%",
    "source": "U.S. Treasury via FRED",
    "sourceUrl": "https://fred.stlouisfed.org/series/DGS2",
-   "asOf": "2026-12-02T00:00:00.000Z",
+   "asOf": "2026-12-03T00:00:00.000Z",
    "order": 1,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "us-10y",
    "label": "US 10Y Treasury",
    "category": "rate",
-   "value": 5.07,
+   "value": 5.08,
    "changeAbs": 0.01,
    "changePct": 0.2,
    "unit": "%",
    "source": "U.S. Treasury via FRED",
    "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
-   "asOf": "2026-12-02T00:00:00.000Z",
+   "asOf": "2026-12-03T00:00:00.000Z",
    "order": 2,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "us-30y",
    "label": "US 30Y Treasury",
    "category": "rate",
    "value": 5.42,
-   "changeAbs": 0.01,
-   "changePct": 0.18,
+   "changeAbs": 0,
+   "changePct": 0,
    "unit": "%",
    "source": "U.S. Treasury via FRED",
    "sourceUrl": "https://fred.stlouisfed.org/series/DGS30",
-   "asOf": "2026-12-02T00:00:00.000Z",
+   "asOf": "2026-12-03T00:00:00.000Z",
    "order": 3,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "us-10y-real",
    "label": "US 10Y Real Yield",
    "category": "rate",
-   "value": 2.91,
-   "changeAbs": 0.03,
-   "changePct": 1.04,
+   "value": 2.95,
+   "changeAbs": 0.04,
+   "changePct": 1.37,
    "unit": "%",
    "source": "U.S. Treasury via FRED",
    "sourceUrl": "https://fred.stlouisfed.org/series/DFII10",
-   "asOf": "2026-12-02T00:00:00.000Z",
+   "asOf": "2026-12-03T00:00:00.000Z",
    "order": 4,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "breakeven-10y",
    "label": "10Y Breakeven Inflation",
    "category": "rate",
-   "value": 2.13,
-   "changeAbs": -0.03,
-   "changePct": -1.39,
+   "value": 2.11,
+   "changeAbs": -0.02,
+   "changePct": -0.94,
    "unit": "%",
    "source": "Federal Reserve Bank of St. Louis",
    "sourceUrl": "https://fred.stlouisfed.org/series/T10YIE",
-   "asOf": "2026-12-03T00:00:00.000Z",
+   "asOf": "2026-12-04T00:00:00.000Z",
    "order": 5,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "us-30y-mortgage",
@@ -89,7 +89,7 @@
    "asOf": "2026-12-03T00:00:00.000Z",
    "order": 6,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "us-cpi",
@@ -104,37 +104,37 @@
    "asOf": "2026-10-01T00:00:00.000Z",
    "order": 7,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "xau",
    "label": "Gold",
    "category": "commodity",
-   "value": 3645.62,
+   "value": 3795.15,
    "changePct": null,
    "changeAbs": null,
    "unit": "USD/oz",
    "source": "gold-api.com",
    "sourceUrl": "https://api.gold-api.com",
-   "asOf": "2026-12-04T10:37:14Z",
+   "asOf": "2026-12-05T02:52:15Z",
    "order": 30,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "xag",
    "label": "Silver",
    "category": "commodity",
-   "value": 43.45,
+   "value": 46.35,
    "changePct": null,
    "changeAbs": null,
    "unit": "USD/oz",
    "source": "gold-api.com",
    "sourceUrl": "https://api.gold-api.com",
-   "asOf": "2026-12-04T10:37:14Z",
+   "asOf": "2026-12-05T02:52:15Z",
    "order": 31,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "wti",
@@ -149,52 +149,52 @@
    "asOf": "2026-12-01T00:00:00.000Z",
    "order": 32,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "usd-eur",
    "label": "USD / EUR",
    "category": "fx",
-   "value": 0.9241,
+   "value": 0.9238,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2026-12-04T00:02:32.000Z",
+   "asOf": "2026-12-05T00:02:31.000Z",
    "order": 40,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "usd-gbp",
    "label": "USD / GBP",
    "category": "fx",
-   "value": 0.7709,
+   "value": 0.7707,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2026-12-04T00:02:32.000Z",
+   "asOf": "2026-12-05T00:02:31.000Z",
    "order": 41,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "usd-jpy",
    "label": "USD / JPY",
    "category": "fx",
-   "value": 160.7405,
+   "value": 160.7301,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2026-12-04T00:02:32.000Z",
+   "asOf": "2026-12-05T00:02:31.000Z",
    "order": 42,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "usd-aed",
@@ -206,40 +206,40 @@
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2026-12-04T00:02:32.000Z",
+   "asOf": "2026-12-05T00:02:31.000Z",
    "order": 43,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "usd-chf",
    "label": "USD / CHF",
    "category": "fx",
-   "value": 0.8511,
+   "value": 0.8524,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2026-12-04T00:02:32.000Z",
+   "asOf": "2026-12-05T00:02:31.000Z",
    "order": 44,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "usd-inr",
    "label": "USD / INR",
    "category": "fx",
-   "value": 93.0873,
+   "value": 93.0681,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2026-12-04T00:02:32.000Z",
+   "asOf": "2026-12-05T00:02:31.000Z",
    "order": 45,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "dxy-broad",
@@ -254,37 +254,37 @@
    "asOf": "2026-11-27T00:00:00.000Z",
    "order": 46,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "btc-usd",
    "label": "Bitcoin",
    "category": "crypto",
-   "value": 51372.4,
-   "changeAbs": -1388.3,
-   "changePct": -2.63,
+   "value": 43650,
+   "changeAbs": -1782.7,
+   "changePct": -3.92,
    "unit": "USD",
    "source": "Kraken",
    "sourceUrl": "https://www.kraken.com",
-   "asOf": "2026-12-04T10:37:28.955Z",
+   "asOf": "2026-12-05T02:52:21.437Z",
    "order": 50,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   },
   {
    "symbol": "eth-usd",
    "label": "Ethereum",
    "category": "crypto",
-   "value": 1573.38,
-   "changeAbs": -38.22,
-   "changePct": -2.37,
+   "value": 1371.49,
+   "changeAbs": -41.28,
+   "changePct": -2.92,
    "unit": "USD",
    "source": "Kraken",
    "sourceUrl": "https://www.kraken.com",
-   "asOf": "2026-12-04T10:37:28.955Z",
+   "asOf": "2026-12-05T02:52:21.437Z",
    "order": 51,
    "stale": false,
-   "fetched_at": "2026-12-04T10:37:29.703Z"
+   "fetched_at": "2026-12-05T02:52:21.684Z"
   }
  ]
 }
