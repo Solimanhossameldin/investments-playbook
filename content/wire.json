@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-04T23:15:05.105Z",
+ "fetchedAt": "2026-12-05T04:27:48.353Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -582,15 +582,6 @@
    "sourceLabel": "Press",
    "category": "rates",
    "feed": "ecb"
-  },
-  {
-   "title": "Jefferson, New Technology, Old Questions: Productivity Puzzles and the Macroeconomy",
-   "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
-   "published": "2026-11-14T00:00:00.000Z",
-   "source": "Federal Reserve",
-   "sourceLabel": "Speeches",
-   "category": "rates",
-   "feed": "fed-speeches"
   }
  ]
 }
