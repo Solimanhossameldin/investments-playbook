@@ -262,7 +262,7 @@ await t("saving validates on the server, not just in the browser", async () => {
   // an empty required field has to be caught on this side.
   const r = await call("/api/save", EDIT_ENV, {
     method: "POST",
-    headers: { "content-type": "application/json", ...(await signedIn()) },
+    headers: { "content-type": "application/json", origin: "https://admin.example.com", ...(await signedIn()) },
     body: JSON.stringify({
       section: "playbooks",
       slug: "net-rental-yield",
@@ -280,11 +280,44 @@ await t("a slug that could escape the content directory is refused", async () =>
   for (const slug of ["../../etc/passwd", "a/b", "UPPER", "", "with space"]) {
     const r = await call("/api/save", EDIT_ENV, {
       method: "POST",
-      headers: { "content-type": "application/json", ...(await signedIn()) },
+      headers: { "content-type": "application/json", origin: "https://admin.example.com", ...(await signedIn()) },
       body: JSON.stringify({ section: "playbooks", slug, meta: {}, body: "" }),
     });
     assert.equal(r.status, 400, `accepted slug ${JSON.stringify(slug)}`);
   }
+});
+
+await t("saving from another page on the domain is refused", async () => {
+  // Subdomains count as the same site, so the SameSite cookie alone does
+  // not stop a page elsewhere on investmentsplaybook.com from posting here.
+  for (const origin of [null, "https://investmentsplaybook.com", "https://evil.investmentsplaybook.com"]) {
+    const headers = { "content-type": "application/json", ...(await signedIn()) };
+    if (origin) headers.origin = origin;
+    const r = await call("/api/save", EDIT_ENV, {
+      method: "POST", headers,
+      body: JSON.stringify({ section: "playbooks", slug: "x", meta: {}, body: "" }),
+    });
+    assert.equal(r.status, 403, `accepted origin ${origin}`);
+  }
+});
+
+await t("saving accepts JSON only, so a plain form cannot publish", async () => {
+  const r = await call("/api/save", EDIT_ENV, {
+    method: "POST",
+    headers: { "content-type": "text/plain", origin: "https://admin.example.com", ...(await signedIn()) },
+    body: JSON.stringify({ section: "playbooks", slug: "x", meta: {}, body: "" }),
+  });
+  assert.equal(r.status, 415);
+});
+
+await t("the leads CSV turns formulas into text", async () => {
+  const { adminPage } = await import("../admin/worker.js");
+  const page = await adminPage().text();
+  const m = page.match(/if\(\/(\^\[[^\]]+\])\/\.test\(v\)\)v="'"\+v;/);
+  assert.ok(m, "the CSV export has lost its formula guard");
+  const guard = new RegExp(m[1]);
+  for (const bad of ["=HYPERLINK(\"x\")", "+1", "-2+3", "@SUM(A1)", "\tx"]) assert.ok(guard.test(bad), `missed ${bad}`);
+  for (const ok of ["Ahmed", "ahmed@example.com", "+971 50"]) if (!ok.startsWith("+")) assert.ok(!guard.test(ok), `flagged ${ok}`);
 });
 
 await t("an unknown section is refused", async () => {

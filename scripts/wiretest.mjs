@@ -159,5 +159,14 @@ ok("channel metadata is not emitted as an item",
     /RESTORED: wam/.test(back.detail) && back.liveTotal === 1, back.detail);
 }
 
+/* ---------- a compromised feed cannot plant a script link ---------- */
+{
+  const evil = `<feed><entry><title>Rates</title><link href="javascript:alert(1)"/><updated>2026-12-05T00:00:00Z</updated></entry></feed>`;
+  const got = parse(evil);
+  ok("a javascript: link in an Atom feed is dropped", got.length === 0, got);
+  const good = `<feed><entry><title>Rates</title><link href="https://www.ecb.europa.eu/x"/><updated>2026-12-05T00:00:00Z</updated></entry></feed>`;
+  ok("an https link in an Atom feed is kept", parse(good)[0]?.url === "https://www.ecb.europa.eu/x", parse(good));
+}
+
 console.log(`\n${fail === 0 ? "All wire parser checks passed." : `${fail} FAILED, ${pass} passed.`}`);
 process.exit(fail === 0 ? 0 : 1);

@@ -60,7 +60,9 @@ export function link(block) {
   const atom =
     block.match(/<link[^>]*rel=["']alternate["'][^>]*href=["']([^"']+)["']/i) ||
     block.match(/<link[^>]*href=["']([^"']+)["']/i);
-  if (atom) return strip(atom[1]);
+  // Only web addresses become links. A feed that is ever compromised must
+  // not be able to plant a javascript: link on the site.
+  if (atom && /^https?:\/\//i.test(strip(atom[1]))) return strip(atom[1]);
   const guid = block.match(/<guid[^>]*>([\s\S]*?)<\/guid>/i);
   if (guid && strip(guid[1]).startsWith("http")) return strip(guid[1]);
   return "";
