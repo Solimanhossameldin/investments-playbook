@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-05T21:31:37.560Z",
+ "fetchedAt": "2026-12-06T02:46:21.420Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -336,9 +336,9 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
    "published": "2026-11-24T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
@@ -498,9 +498,9 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
    "published": "2026-11-18T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Barr, Investing in America’s Underserved Communities",
