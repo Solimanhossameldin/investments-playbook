@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T01:26:27.693Z",
+ "fetchedAt": "2026-12-07T10:22:33.150Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -25,6 +25,15 @@
   }
  ],
  "items": [
+  {
+   "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
+   "published": "2026-12-07T08:30:00.000Z",
+   "source": "Bank of England",
+   "sourceLabel": "News",
+   "category": "rates",
+   "feed": "boe"
+  },
   {
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
@@ -336,9 +345,9 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
    "published": "2026-11-24T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
@@ -498,9 +507,9 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
    "published": "2026-11-18T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Barr, Investing in America’s Underserved Communities",
@@ -560,24 +569,6 @@
    "title": "Frank Elderson: Smart supervision for small banks",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261116_1~11dd7f62af.en.html",
    "published": "2026-11-16T13:00:00.000Z",
-   "source": "European Central Bank",
-   "sourceLabel": "Press",
-   "category": "rates",
-   "feed": "ecb"
-  },
-  {
-   "title": "Barr, Some Potential Financial Stability Implications of Artificial Intelligence",
-   "url": "https://www.federalreserve.gov/newsevents/speech/barr20261116a.htm",
-   "published": "2026-11-16T10:00:00.000Z",
-   "source": "Federal Reserve",
-   "sourceLabel": "Speeches",
-   "category": "rates",
-   "feed": "fed-speeches"
-  },
-  {
-   "title": "Boris Vujčić: Risks and resilience in the euro area financial system",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261116~db374b56ab.en.html",
-   "published": "2026-11-16T08:30:00.000Z",
    "source": "European Central Bank",
    "sourceLabel": "Press",
    "category": "rates",
