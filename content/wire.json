@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T10:22:33.150Z",
+ "fetchedAt": "2026-12-07T23:57:31.858Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -26,7 +26,25 @@
  ],
  "items": [
   {
-   "title": "FCA and Bank of England set out path to tranform UK wholesale markets through tokenisation",
+   "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
+   "published": "2026-12-07T17:58:00.000Z",
+   "source": "Securities and Exchange Commission",
+   "sourceLabel": "Press releases",
+   "category": "markets",
+   "feed": "sec"
+  },
+  {
+   "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+   "published": "2026-12-07T17:09:00.000Z",
+   "source": "Securities and Exchange Commission",
+   "sourceLabel": "Press releases",
+   "category": "markets",
+   "feed": "sec"
+  },
+  {
+   "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
    "url": "https://www.bankofengland.co.uk/news/2026/december/fca-and-bank-of-england-set-out-path-to-tranform-uk-wholesale-markets-through-tokenisation",
    "published": "2026-12-07T08:30:00.000Z",
    "source": "Bank of England",
@@ -555,24 +573,6 @@
    "sourceLabel": "Speeches",
    "category": "rates",
    "feed": "fed-speeches"
-  },
-  {
-   "title": "Warsh, Opening Remarks",
-   "url": "https://www.federalreserve.gov/newsevents/speech/warsh20261116a.htm",
-   "published": "2026-11-16T17:00:00.000Z",
-   "source": "Federal Reserve",
-   "sourceLabel": "Speeches",
-   "category": "rates",
-   "feed": "fed-speeches"
-  },
-  {
-   "title": "Frank Elderson: Smart supervision for small banks",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261116_1~11dd7f62af.en.html",
-   "published": "2026-11-16T13:00:00.000Z",
-   "source": "European Central Bank",
-   "sourceLabel": "Press",
-   "category": "rates",
-   "feed": "ecb"
   }
  ]
 }
