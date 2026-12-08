@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-07T23:57:31.858Z",
+ "fetchedAt": "2026-12-08T10:39:53.252Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -25,6 +25,15 @@
   }
  ],
  "items": [
+  {
+   "title": "Philip R. Lane: Interview with Le Monde",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
+   "published": "2026-12-08T07:30:00.000Z",
+   "source": "European Central Bank",
+   "sourceLabel": "Press",
+   "category": "rates",
+   "feed": "ecb"
+  },
   {
    "title": "SEC Charges Recently Extradited Russian National in $40 Million Fake CD Investment Scheme",
    "url": "https://www.sec.gov/newsroom/press-releases/2026-124-sec-charges-recently-extradited-russian-national-40-million-fake-cd-investment-scheme",
