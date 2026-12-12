@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-11T20:10:30.953Z",
+ "fetchedAt": "2026-12-12T10:31:53.820Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -33,6 +33,15 @@
    "sourceLabel": "Speeches",
    "category": "rates",
    "feed": "fed-speeches"
+  },
+  {
+   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "published": "2026-12-11T19:00:00.000Z",
+   "source": "Securities and Exchange Commission",
+   "sourceLabel": "Press releases",
+   "category": "markets",
+   "feed": "sec"
   },
   {
    "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
@@ -120,18 +129,18 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
@@ -507,9 +516,9 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
    "published": "2026-11-24T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Daniel E. Pinto appointed to the Bank of England’s Financial Policy Committee",
@@ -555,15 +564,6 @@
    "sourceLabel": "Press",
    "category": "rates",
    "feed": "ecb"
-  },
-  {
-   "title": "Federal Reserve announces College Fed Challenge winners",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-   "published": "2026-11-20T21:15:00.000Z",
-   "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
-   "category": "rates",
-   "feed": "fed-all"
   }
  ]
 }

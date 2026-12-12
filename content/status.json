@@ -4,6 +4,12 @@
    "job": "fetch-wire",
    "status": "ok",
    "detail": "60 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
+   "ranAt": "2026-12-12T10:31:53.820Z"
+  },
+  {
+   "job": "fetch-wire",
+   "status": "ok",
+   "detail": "60 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
    "ranAt": "2026-12-11T20:10:30.953Z"
   },
   {
@@ -233,12 +239,6 @@
    "status": "skipped",
    "detail": "no api key",
    "ranAt": "2026-12-09T16:21:49.189Z"
-  },
-  {
-   "job": "mail-daily-brief",
-   "status": "skipped",
-   "detail": "No brief written for 2026-12-09, so there is nothing to send.",
-   "ranAt": "2026-12-09T16:21:49.086Z"
   }
  ]
 }
