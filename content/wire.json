@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-15T22:42:40.374Z",
+ "fetchedAt": "2026-12-16T09:58:11.957Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -174,18 +174,18 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
+   "sourceLabel": "Monetary policy",
    "category": "rates",
-   "feed": "fed-all"
+   "feed": "fed-monetary"
   },
   {
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
+   "sourceLabel": "Monetary policy",
    "category": "rates",
-   "feed": "fed-all"
+   "feed": "fed-monetary"
   },
   {
    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
