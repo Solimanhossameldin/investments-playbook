@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-17T07:36:57.455Z",
+ "fetchedAt": "2026-12-17T14:37:59.036Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -26,13 +26,58 @@
  ],
  "items": [
   {
+   "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement",
+   "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "published": "2026-12-17T14:00:00.000Z",
+   "source": "European Central Bank",
+   "sourceLabel": "Press",
+   "category": "rates",
+   "feed": "ecb"
+  },
+  {
    "title": "Major Economic Indicators Latest Numbers",
    "url": "https://www.bls.gov/bls/",
-   "published": "2026-12-16T15:00:25.000Z",
+   "published": "2026-12-17T13:30:36.000Z",
    "source": "Bureau of Labor Statistics",
    "sourceLabel": "Economic indicators",
    "category": "macro",
    "feed": "bls"
+  },
+  {
+   "title": "Monetary policy decisions",
+   "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+   "published": "2026-12-17T13:15:00.000Z",
+   "source": "European Central Bank",
+   "sourceLabel": "Press",
+   "category": "rates",
+   "feed": "ecb"
+  },
+  {
+   "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+   "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+   "published": "2026-12-17T12:00:00.000Z",
+   "source": "Bank of England",
+   "sourceLabel": "News",
+   "category": "rates",
+   "feed": "boe"
+  },
+  {
+   "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
+   "url": "https://www.bankofengland.co.uk/letter/2026/cpi-inflation-december-2026",
+   "published": "2026-12-17T12:00:00.000Z",
+   "source": "Bank of England",
+   "sourceLabel": "News",
+   "category": "rates",
+   "feed": "boe"
+  },
+  {
+   "title": "Monetary Policy Committee dates for 2028",
+   "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+   "published": "2026-12-17T12:00:00.000Z",
+   "source": "Bank of England",
+   "sourceLabel": "News",
+   "category": "rates",
+   "feed": "boe"
   },
   {
    "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
@@ -210,18 +255,18 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
+   "sourceLabel": "Monetary policy",
    "category": "rates",
-   "feed": "fed-all"
+   "feed": "fed-monetary"
   },
   {
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
+   "sourceLabel": "Monetary policy",
    "category": "rates",
-   "feed": "fed-all"
+   "feed": "fed-monetary"
   },
   {
    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
@@ -497,33 +542,6 @@
    "title": "Payments systems Memorandum of Understanding",
    "url": "https://www.bankofengland.co.uk/news/2024/march/payment-systems-memorandum-of-understanding",
    "published": "2026-11-26T15:00:00.000Z",
-   "source": "Bank of England",
-   "sourceLabel": "News",
-   "category": "rates",
-   "feed": "boe"
-  },
-  {
-   "title": "Statistical Notice 2026/09 - Update to the classification of accounts guide",
-   "url": "https://www.bankofengland.co.uk/statistics/notice/2026/statistical-notice-2026-09",
-   "published": "2026-11-26T12:49:47.000Z",
-   "source": "Bank of England",
-   "sourceLabel": "News",
-   "category": "rates",
-   "feed": "boe"
-  },
-  {
-   "title": "Meeting of 28-29 October 2026",
-   "url": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-   "published": "2026-11-26T12:30:00.000Z",
-   "source": "European Central Bank",
-   "sourceLabel": "Press",
-   "category": "rates",
-   "feed": "ecb"
-  },
-  {
-   "title": "Financial Policy Committee Record – November 2026",
-   "url": "https://www.bankofengland.co.uk/financial-policy-committee-record/2026/november-2026",
-   "published": "2026-11-26T10:30:00.000Z",
    "source": "Bank of England",
    "sourceLabel": "News",
    "category": "rates",
