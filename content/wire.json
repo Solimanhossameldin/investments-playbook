@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T19:45:57.937Z",
+ "fetchedAt": "2026-12-18T23:22:53.059Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -25,6 +25,15 @@
   }
  ],
  "items": [
+  {
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "published": "2026-12-18T21:12:39.000Z",
+   "source": "Securities and Exchange Commission",
+   "sourceLabel": "Press releases",
+   "category": "markets",
+   "feed": "sec"
+  },
   {
    "title": "Bowman, Opening Remarks",
    "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
@@ -336,18 +345,18 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
+   "sourceLabel": "Monetary policy",
    "category": "rates",
-   "feed": "fed-all"
+   "feed": "fed-monetary"
   },
   {
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
+   "sourceLabel": "Monetary policy",
    "category": "rates",
-   "feed": "fed-all"
+   "feed": "fed-monetary"
   },
   {
    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
