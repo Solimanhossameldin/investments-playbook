@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-18T15:06:24.832Z",
+ "fetchedAt": "2026-12-18T19:45:57.937Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -26,6 +26,15 @@
  ],
  "items": [
   {
+   "title": "Bowman, Opening Remarks",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "published": "2026-12-18T16:00:00.000Z",
+   "source": "Federal Reserve",
+   "sourceLabel": "Speeches",
+   "category": "rates",
+   "feed": "fed-speeches"
+  },
+  {
    "title": "Major Economic Indicators Latest Numbers",
    "url": "https://www.bls.gov/bls/",
    "published": "2026-12-18T15:02:04.000Z",
@@ -42,6 +51,15 @@
    "sourceLabel": "Press",
    "category": "rates",
    "feed": "ecb"
+  },
+  {
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "url": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "published": "2026-12-18T13:50:00.000Z",
+   "source": "Securities and Exchange Commission",
+   "sourceLabel": "Press releases",
+   "category": "markets",
+   "feed": "sec"
   },
   {
    "title": "PRA, FCA and Lloyd’s implement coordinated approach to appointments for the Lloyd’s market",
