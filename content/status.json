@@ -1,6 +1,42 @@
 {
  "runs": [
   {
+   "job": "mail-audit",
+   "status": "skipped",
+   "detail": "no api key",
+   "ranAt": "2026-12-19T00:24:16.521Z"
+  },
+  {
+   "job": "mail-daily-brief",
+   "status": "skipped",
+   "detail": "No brief written for 2026-12-19, so there is nothing to send.",
+   "ranAt": "2026-12-19T00:24:16.482Z"
+  },
+  {
+   "job": "generate-daily-brief",
+   "status": "skipped",
+   "detail": "No model API key configured. Set GEMINI_API_KEY or OPENAI_API_KEY.",
+   "ranAt": "2026-12-19T00:24:16.442Z"
+  },
+  {
+   "job": "configuration",
+   "status": "incomplete",
+   "detail": "nothing configured. Missing: GEMINI_API_KEY, MAILERLITE_API_KEY",
+   "ranAt": "2026-12-19T00:24:16.412Z"
+  },
+  {
+   "job": "fetch-photos",
+   "status": "ok",
+   "detail": "5 of 5 photographs published, 2 staged for preview",
+   "ranAt": "2026-12-19T00:24:16.382Z"
+  },
+  {
+   "job": "fetch-market-data",
+   "status": "partial",
+   "detail": "11 figures refreshed. Notes: macro DCOILWTICO HTTP 403; DTWEXBGS HTTP 403; CPIAUCSL HTTP 403; fred-DGS2 DGS2 HTTP 403; DGS30 HTTP 403; DFII10 HTTP 403; T10YIE HTTP 403; MORTGAGE30US HTTP 403",
+   "ranAt": "2026-12-19T00:24:15.893Z"
+  },
+  {
    "job": "fetch-wire",
    "status": "ok",
    "detail": "65 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
@@ -203,42 +239,6 @@
    "status": "ok",
    "detail": "update=success, deploy=success, submit=success",
    "ranAt": "2026-12-17T01:46:58.576Z"
-  },
-  {
-   "job": "indexnow",
-   "status": "ok",
-   "detail": "submitted 157 urls, HTTP 200",
-   "ranAt": "2026-12-17T01:46:49.165Z"
-  },
-  {
-   "job": "mail-audit",
-   "status": "skipped",
-   "detail": "no api key",
-   "ranAt": "2026-12-17T01:46:03.506Z"
-  },
-  {
-   "job": "mail-daily-brief",
-   "status": "skipped",
-   "detail": "No brief written for 2026-12-17, so there is nothing to send.",
-   "ranAt": "2026-12-17T01:46:03.463Z"
-  },
-  {
-   "job": "generate-daily-brief",
-   "status": "skipped",
-   "detail": "No model API key configured. Set GEMINI_API_KEY or OPENAI_API_KEY.",
-   "ranAt": "2026-12-17T01:46:03.425Z"
-  },
-  {
-   "job": "configuration",
-   "status": "incomplete",
-   "detail": "nothing configured. Missing: GEMINI_API_KEY, MAILERLITE_API_KEY",
-   "ranAt": "2026-12-17T01:46:03.395Z"
-  },
-  {
-   "job": "fetch-photos",
-   "status": "ok",
-   "detail": "5 of 5 photographs published, 2 staged for preview",
-   "ranAt": "2026-12-17T01:46:03.361Z"
   }
  ]
 }
