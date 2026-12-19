@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T11:00:23.624Z",
+ "asOf": "2026-12-19T23:50:41.945Z",
  "windowYears": 12,
  "series": {
   "real-yield": {
@@ -994,7 +994,8 @@
      2.8
     ]
    ],
-   "fetchedAt": "2026-12-12T11:00:18.417Z"
+   "fetchedAt": "2026-12-12T11:00:18.417Z",
+   "stale": true
   },
   "mortgage": {
    "key": "mortgage",
@@ -1988,7 +1989,8 @@
      7.23
     ]
    ],
-   "fetchedAt": "2026-12-12T11:00:18.887Z"
+   "fetchedAt": "2026-12-12T11:00:18.887Z",
+   "stale": true
   },
   "curve": {
    "key": "curve",
@@ -2982,7 +2984,8 @@
      0.15
     ]
    ],
-   "fetchedAt": "2026-12-12T11:00:21.333Z"
+   "fetchedAt": "2026-12-12T11:00:21.333Z",
+   "stale": true
   },
   "breakeven": {
    "key": "breakeven",
@@ -3972,7 +3975,8 @@
      2.09
     ]
    ],
-   "fetchedAt": "2026-12-12T11:00:22.241Z"
+   "fetchedAt": "2026-12-12T11:00:22.241Z",
+   "stale": true
   },
   "cpi": {
    "key": "cpi",
@@ -4570,7 +4574,8 @@
      3.73
     ]
    ],
-   "fetchedAt": "2026-12-12T11:00:22.515Z"
+   "fetchedAt": "2026-12-12T11:00:22.515Z",
+   "stale": true
   },
   "dollar": {
    "key": "dollar",
@@ -5564,7 +5569,8 @@
      124.5892
     ]
    ],
-   "fetchedAt": "2026-12-12T11:00:22.720Z"
+   "fetchedAt": "2026-12-12T11:00:22.720Z",
+   "stale": true
   },
   "oil": {
    "key": "oil",
@@ -6558,8 +6564,17 @@
      84.21
     ]
    ],
-   "fetchedAt": "2026-12-12T11:00:23.624Z"
+   "fetchedAt": "2026-12-12T11:00:23.624Z",
+   "stale": true
   }
  },
- "errors": {}
+ "errors": {
+  "real-yield": "HTTP 403",
+  "mortgage": "HTTP 403",
+  "curve": "HTTP 403",
+  "breakeven": "HTTP 403",
+  "cpi": "HTTP 403",
+  "dollar": "HTTP 403",
+  "oil": "HTTP 403"
+ }
 }
