@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-19T00:24:15.893Z",
+ "asOf": "2026-12-19T09:01:22.718Z",
  "quotes": [
   {
    "symbol": "us-2y",
@@ -28,7 +28,7 @@
    "sourceUrl": "https://fred.stlouisfed.org/series/DGS10",
    "asOf": "2026-12-17T00:00:00.000Z",
    "order": 2,
-   "stale": false,
+   "stale": true,
    "fetched_at": "2026-12-19T00:24:15.893Z"
   },
   {
@@ -116,10 +116,10 @@
    "unit": "USD/oz",
    "source": "gold-api.com",
    "sourceUrl": "https://api.gold-api.com",
-   "asOf": "2026-12-19T00:24:10Z",
+   "asOf": "2026-12-19T09:01:10Z",
    "order": 30,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "xag",
@@ -131,10 +131,10 @@
    "unit": "USD/oz",
    "source": "gold-api.com",
    "sourceUrl": "https://api.gold-api.com",
-   "asOf": "2026-12-19T00:24:09Z",
+   "asOf": "2026-12-19T09:01:10Z",
    "order": 31,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "wti",
@@ -164,7 +164,7 @@
    "asOf": "2026-12-19T00:02:31.000Z",
    "order": 40,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "usd-gbp",
@@ -179,7 +179,7 @@
    "asOf": "2026-12-19T00:02:31.000Z",
    "order": 41,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "usd-jpy",
@@ -194,7 +194,7 @@
    "asOf": "2026-12-19T00:02:31.000Z",
    "order": 42,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "usd-aed",
@@ -209,7 +209,7 @@
    "asOf": "2026-12-19T00:02:31.000Z",
    "order": 43,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "usd-chf",
@@ -224,7 +224,7 @@
    "asOf": "2026-12-19T00:02:31.000Z",
    "order": 44,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "usd-inr",
@@ -239,7 +239,7 @@
    "asOf": "2026-12-19T00:02:31.000Z",
    "order": 45,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "dxy-broad",
@@ -260,31 +260,31 @@
    "symbol": "btc-usd",
    "label": "Bitcoin",
    "category": "crypto",
-   "value": 45678.8,
-   "changeAbs": -21.3,
-   "changePct": -0.05,
+   "value": 47026.6,
+   "changeAbs": 1326.5,
+   "changePct": 2.9,
    "unit": "USD",
    "source": "Kraken",
    "sourceUrl": "https://www.kraken.com",
-   "asOf": "2026-12-19T00:24:15.464Z",
+   "asOf": "2026-12-19T09:01:22.446Z",
    "order": 50,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   },
   {
    "symbol": "eth-usd",
    "label": "Ethereum",
    "category": "crypto",
-   "value": 1517.88,
-   "changeAbs": 3.28,
-   "changePct": 0.22,
+   "value": 1569.37,
+   "changeAbs": 54.77,
+   "changePct": 3.62,
    "unit": "USD",
    "source": "Kraken",
    "sourceUrl": "https://www.kraken.com",
-   "asOf": "2026-12-19T00:24:15.464Z",
+   "asOf": "2026-12-19T09:01:22.446Z",
    "order": 51,
    "stale": false,
-   "fetched_at": "2026-12-19T00:24:15.893Z"
+   "fetched_at": "2026-12-19T09:01:22.718Z"
   }
  ]
 }
