@@ -1,6 +1,42 @@
 {
  "runs": [
   {
+   "job": "mail-audit",
+   "status": "skipped",
+   "detail": "no api key",
+   "ranAt": "2026-12-21T00:21:53.635Z"
+  },
+  {
+   "job": "mail-daily-brief",
+   "status": "skipped",
+   "detail": "No brief written for 2026-12-21, so there is nothing to send.",
+   "ranAt": "2026-12-21T00:21:53.585Z"
+  },
+  {
+   "job": "generate-daily-brief",
+   "status": "skipped",
+   "detail": "No model API key configured. Set GEMINI_API_KEY or OPENAI_API_KEY.",
+   "ranAt": "2026-12-21T00:21:53.539Z"
+  },
+  {
+   "job": "configuration",
+   "status": "incomplete",
+   "detail": "nothing configured. Missing: GEMINI_API_KEY, MAILERLITE_API_KEY",
+   "ranAt": "2026-12-21T00:21:53.503Z"
+  },
+  {
+   "job": "fetch-photos",
+   "status": "ok",
+   "detail": "5 of 5 photographs published, 2 staged for preview",
+   "ranAt": "2026-12-21T00:21:53.462Z"
+  },
+  {
+   "job": "fetch-market-data",
+   "status": "partial",
+   "detail": "10 figures refreshed. Notes: rates DGS2 HTTP 403; DGS10 HTTP 403; DGS30 HTTP 403; DFII10 HTTP 403; T10YIE HTTP 403; MORTGAGE30US HTTP 403; macro DCOILWTICO HTTP 403; DTWEXBGS HTTP 403; CPIAUCSL HTTP 403",
+   "ranAt": "2026-12-21T00:21:52.803Z"
+  },
+  {
    "job": "fetch-wire",
    "status": "ok",
    "detail": "64 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
@@ -203,42 +239,6 @@
    "status": "ok",
    "detail": "64 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
    "ranAt": "2026-12-19T08:26:20.238Z"
-  },
-  {
-   "job": "fetch-wire",
-   "status": "ok",
-   "detail": "65 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
-   "ranAt": "2026-12-19T02:27:50.939Z"
-  },
-  {
-   "job": "pipeline",
-   "status": "ok",
-   "detail": "update=success, deploy=success, submit=success",
-   "ranAt": "2026-12-19T00:25:05.319Z"
-  },
-  {
-   "job": "indexnow",
-   "status": "ok",
-   "detail": "submitted 157 urls, HTTP 200",
-   "ranAt": "2026-12-19T00:24:51.276Z"
-  },
-  {
-   "job": "mail-audit",
-   "status": "skipped",
-   "detail": "no api key",
-   "ranAt": "2026-12-19T00:24:16.521Z"
-  },
-  {
-   "job": "mail-daily-brief",
-   "status": "skipped",
-   "detail": "No brief written for 2026-12-19, so there is nothing to send.",
-   "ranAt": "2026-12-19T00:24:16.482Z"
-  },
-  {
-   "job": "generate-daily-brief",
-   "status": "skipped",
-   "detail": "No model API key configured. Set GEMINI_API_KEY or OPENAI_API_KEY.",
-   "ranAt": "2026-12-19T00:24:16.442Z"
   }
  ]
 }
