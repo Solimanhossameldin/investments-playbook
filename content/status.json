@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "pipeline",
+   "status": "ok",
+   "detail": "update=success, deploy=success, submit=success",
+   "ranAt": "2026-12-21T10:22:44.748Z"
+  },
+  {
    "job": "indexnow",
    "status": "ok",
    "detail": "submitted 157 urls, HTTP 200",
@@ -233,12 +239,6 @@
    "status": "partial",
    "detail": "12 figures refreshed. Notes: macro DCOILWTICO HTTP 403; DTWEXBGS HTTP 403; CPIAUCSL HTTP 403; fred-DGS2 DGS2 HTTP 403; DGS10 HTTP 403; T10YIE HTTP 403; MORTGAGE30US HTTP 403",
    "ranAt": "2026-12-19T23:50:41.175Z"
-  },
-  {
-   "job": "fetch-wire",
-   "status": "ok",
-   "detail": "64 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
-   "ranAt": "2026-12-19T21:43:40.861Z"
   }
  ]
 }
