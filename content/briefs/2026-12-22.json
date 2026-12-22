@@ -1,0 +1,127 @@
+{
+ "slug": "2026-12-22-paid-to-wait",
+ "date": "2026-12-22",
+ "title": "Paid to wait",
+ "emoji": "⏳",
+ "subtitle": "Short rates pay nearly what long ones do, mortgage spreads widen, and real yields set the bar.",
+ "subject": "Two years pays 4.81%. Ten years pays 4.98%.",
+ "readMinutes": 3,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "Two years pays almost what ten years pays",
+   "what_happened": "On 18 December the US two year Treasury yielded 4.81 percent and the ten year 4.98 percent, a gap of just 17 basis points (a basis point is a hundredth of a percent). The thirty year closed at 5.37 percent. Across the Atlantic, the Bank of England held Bank Rate at 4 percent at its December meeting.",
+   "what_it_means": "A flat front of the curve means investors are paid very little extra for locking money away for eight more years. That extra pay, the term premium, is meant to compensate for not knowing what inflation and interest rates will do over a decade. When it is this thin, the market is saying one of two things: either it expects short rates to stay high for a long time, or it is not demanding much for the uncertainty. The thirty year tells a different story. At 5.37 percent it sits 56 basis points above the two year, so the very long end is still charging for distance. The shape is flat in the middle and steep at the far end, which usually points to worries about inflation and government borrowing a long way out rather than about next year.",
+   "what_it_means_for_you": "This is the duration question: how much rate risk you are carrying for each unit of extra yield. If a two year bond or a deposit pays within a fraction of a ten year bond, the ten year has to earn its place through something other than income, usually the hope that rates fall and its price rises. That is a bet, not a yield. It is worth checking what share of your fixed income sits in long maturities, and whether you chose that or inherited it from a fund default. For dirham savers the same logic applies to term deposits, since the dirham follows the dollar.",
+   "tags": [
+    "curve",
+    "duration",
+    "rates"
+   ],
+   "sources": [
+    {
+     "name": "US 2 year Treasury, FRED",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+     "name": "US 10 year Treasury, FRED",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "US 30 year Treasury, FRED",
+     "url": "https://fred.stlouisfed.org/series/DGS30"
+    },
+    {
+     "name": "Bank of England, December 2026 Monetary Policy Summary",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    }
+   ]
+  },
+  {
+   "heading": "The mortgage spread has widened",
+   "what_happened": "The average US thirty year fixed mortgage rate was 7.15 percent in the week to 17 December, according to Freddie Mac, down eight basis points on the week. The thirty year Treasury closed at 5.37 percent a day later. The gap between the two is 178 basis points. When this brief last ran, on 26 August, the same gap was 142 basis points.",
+   "what_it_means": "Mortgage rates follow government bond yields, but not one for one. Lenders add a spread to cover the risk that borrowers refinance early, the cost of funding, and their own margin. When that spread widens, borrowers pay more even if bond yields stand still. A 36 basis point widening since August is the lender side of the market asking for more, not the bond market. In the Gulf the link runs through the currency. The dirham is pegged at 3.6725 to the dollar, so UAE interest rates move with US rates, and dirham mortgage pricing is set off a benchmark that tracks dollar money markets. A Dubai buyer is therefore borrowing at a price shaped in Washington, then adding a local bank margin on top.",
+   "what_it_means_for_you": "This is the net yield question, not the gross yield question. If a Dubai unit shows a gross yield in the sevens, the number that matters is the net yield after service charges, vacancy and fees, compared with what your borrowing actually costs. When the gap between those two is thin, leverage adds risk without adding much return. It is worth asking your bank how your rate is built, benchmark plus margin, and how often it resets.",
+   "tags": [
+    "mortgage",
+    "peg",
+    "dubai",
+    "yield"
+   ],
+   "sources": [
+    {
+     "name": "Freddie Mac 30 year fixed mortgage average, FRED",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "US 30 year Treasury, FRED",
+     "url": "https://fred.stlouisfed.org/series/DGS30"
+    },
+    {
+     "name": "Investments Playbook brief, 26 August 2026",
+     "url": "https://investmentsplaybook.com/brief/2026-08-26-the-curve-and-the-keys/"
+    }
+   ]
+  },
+  {
+   "heading": "2.84 percent after inflation",
+   "what_happened": "The US ten year real yield, the return on inflation protected Treasuries, was 2.84 percent on 18 December. The ten year breakeven inflation rate, the inflation the bond market is pricing, was 2.15 percent on 21 December. Gold traded at 3,589.03 dollars an ounce on 22 December.",
+   "what_it_means": "A real yield is what money earns once inflation is taken out. It is the cleanest measure of the reward for waiting, and every other asset is quietly measured against it. Add the 2.84 percent real yield to the 2.15 percent breakeven and you arrive near the 4.98 percent nominal ten year: more than half of today's yield is real return, not inflation compensation. That matters for assets that pay nothing. Gold has no coupon and no rent, so the cost of holding it is the real yield you give up. A high real yield raises that cost, which is why gold and real yields have often moved in opposite directions, although the link has loosened when central banks have been heavy buyers.",
+   "what_it_means_for_you": "This is the hurdle rate problem. Any investment you hold should be asked whether it beats 2.84 percent a year after inflation, with the risk it carries. For a property that means net yield plus realistic growth, after costs. For gold it means accepting that you are paying for insurance, not income, and checking whether your allocation is sized like insurance. For a discounted cash flow on an off-plan payment plan, the real yield is the floor of your discount rate, not the ceiling.",
+   "tags": [
+    "inflation",
+    "gold",
+    "rates"
+   ],
+   "sources": [
+    {
+     "name": "US 10 year real yield, FRED",
+     "url": "https://fred.stlouisfed.org/series/DFII10"
+    },
+    {
+     "name": "10 year breakeven inflation rate, FRED",
+     "url": "https://fred.stlouisfed.org/series/T10YIE"
+    },
+    {
+     "name": "Gold spot, gold-api.com",
+     "url": "https://api.gold-api.com"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "US 2Y Treasury",
+   "value": "4.81%",
+   "note": "18 Dec, 17bp below the ten year"
+  },
+  {
+   "label": "US 10Y Treasury",
+   "value": "4.98%",
+   "note": "18 Dec"
+  },
+  {
+   "label": "US 30Y mortgage",
+   "value": "7.15%",
+   "note": "Week to 17 Dec, Freddie Mac"
+  },
+  {
+   "label": "US 10Y real yield",
+   "value": "2.84%",
+   "note": "18 Dec, return after inflation"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,589.03",
+   "note": "Per ounce, 22 Dec"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$45,318.90",
+   "note": "22 Dec, Kraken, up 0.71% on the day"
+  }
+ ],
+ "calendar": [],
+ "publishedAt": "2026-12-22T10:02:15.048Z",
+ "generatedBy": "claude-opus-5-5 (manual, no API key)"
+}
