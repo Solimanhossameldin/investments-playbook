@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-24T00:54:40.250Z",
+ "fetchedAt": "2026-12-24T07:04:50.025Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -25,6 +25,15 @@
   }
  ],
  "items": [
+  {
+   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "published": "2026-12-24T07:00:00.000Z",
+   "source": "European Central Bank",
+   "sourceLabel": "Press",
+   "category": "rates",
+   "feed": "ecb"
+  },
   {
    "title": "Minutes of the Meeting of the Court of Directors held on 22 October 2026",
    "url": "https://www.bankofengland.co.uk/minutes/2026/december/court-minutes-22-october-2026",
