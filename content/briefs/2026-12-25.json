@@ -1,0 +1,112 @@
+{
+ "slug": "2026-12-25-a-week-of-oil",
+ "date": "2026-12-25",
+ "title": "A week of oil",
+ "emoji": "🛢️",
+ "subtitle": "Crude jumps while inflation expectations hold, the peg sets your real price, and bitcoin swings again.",
+ "subject": "Oil rose 11% in a week. Inflation bets barely moved.",
+ "readMinutes": 3,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "Oil gained eleven percent in a week",
+   "what_happened": "West Texas Intermediate crude closed at 86.64 dollars a barrel on 22 December, up 2.17 dollars, or 2.57 percent, on the day. A week earlier, on 15 December, it was 77.73 dollars. That is a rise of 8.91 dollars, or about 11.5 percent, in five trading sessions. Over the same stretch the bond market's ten year inflation expectation, the breakeven rate, barely moved and stood at 2.17 percent on 24 December.",
+   "what_it_means": "Oil feeds into inflation twice. The first round is direct: fuel, freight and electricity prices move within weeks. The second round is slower and matters more, because it works through wages and through companies passing higher costs into their own prices. Bond investors look through the first round and watch for the second. A breakeven rate that holds near 2.17 percent while crude jumps tells you the market is treating this as a price shock to absorb, not yet as a change in the inflation regime, the long-run pattern of price rises. That reading can change quickly if the higher price lasts for months rather than weeks. Oil is also unusually concentrated: a small number of producers and shipping routes set the marginal barrel, so supply news can move it far more than demand news does.",
+   "what_it_means_for_you": "This is an inflation question, and it is worth asking where oil already sits in your life before adding it to a portfolio. If you live in the Gulf, your income, local economy and property market are already tied to energy, so more oil exposure may concentrate risk rather than spread it. If you hold inflation protected bonds, their payout tracks consumer prices, not crude, so they respond to the second round, not the first. Check whether a holding protects you against what you actually spend money on.",
+   "tags": [
+    "oil",
+    "inflation",
+    "diversification"
+   ],
+   "sources": [
+    {
+     "name": "Crude oil WTI, EIA via FRED",
+     "url": "https://fred.stlouisfed.org/series/DCOILWTICO"
+    },
+    {
+     "name": "10 year breakeven inflation rate, FRED",
+     "url": "https://fred.stlouisfed.org/series/T10YIE"
+    }
+   ]
+  },
+  {
+   "heading": "Your currency is part of the price",
+   "what_happened": "On 25 December one US dollar bought 3.6725 dirhams, 92.95 Indian rupees and 0.7823 pounds sterling. Because the dirham is pegged to the dollar, one dirham costs about 25.31 rupees and about 0.213 pounds. In the US, the average thirty year fixed mortgage rate rose six basis points to 7.21 percent in the week to 24 December, according to Freddie Mac.",
+   "what_it_means": "A Dubai property is priced in dirhams, but most international buyers earn, save and eventually spend in something else. The peg means a Dubai purchase is, in currency terms, a dollar purchase. If the rupee or the pound weakens against the dollar after you buy, your property is worth more in your home currency even if its dirham price stands still, and the reverse is also true. Rent works the same way: a dirham yield converted to rupees or pounds rises and falls with the exchange rate, not only with the tenant. In the US, the opposite problem shows up. Buyers there borrow and earn in the same currency, so their main exposure is the rate itself, and at 7.21 percent the monthly cost of a loan has moved again in a single week.",
+   "what_it_means_for_you": "This is the currency question that sits underneath the yield question. Before comparing a Dubai net yield with one at home, convert both to the currency you will eventually spend. If you are borrowing at home to buy in Dubai, you carry a mismatch: the loan is in one currency and the asset in another. That can work in your favour, but it is a position, not a neutral choice, and it is worth deciding whether you want it.",
+   "tags": [
+    "currency",
+    "peg",
+    "dubai",
+    "mortgage"
+   ],
+   "sources": [
+    {
+     "name": "Exchange rates, ExchangeRate-API",
+     "url": "https://www.exchangerate-api.com"
+    },
+    {
+     "name": "Freddie Mac 30 year fixed mortgage average, FRED",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    }
+   ]
+  },
+  {
+   "heading": "Nine percent in three days",
+   "what_happened": "Bitcoin traded at 49,445.80 dollars on Kraken on 25 December, up 0.53 percent on the day. On 22 December it was 45,318.90 dollars. That is a gain of about 9.1 percent in three days. Ethereum traded at 1,564.17 dollars, up 0.24 percent on the day.",
+   "what_it_means": "A nine percent move in three days would be a remarkable quarter for a bond index and a strong year for many equity funds. In crypto it is an ordinary week. Volatility, the size of typical price swings, is the defining feature of the asset, and it runs in both directions with the same force. What makes volatility costly is not the swings themselves but the decisions they provoke: buying after a run because it feels safer, selling after a fall because it feels urgent. Those choices turn a volatile asset into a poor result. The price on any single day tells you very little about the price a year from now, because the range of plausible outcomes is so wide.",
+   "what_it_means_for_you": "This is the position sizing question. A useful test is to imagine the holding halving and ask whether that would change your plans, your sleep, or your other decisions. If it would, the position is larger than your tolerance, whatever the recent gain. If you hold crypto, it is also worth writing down now the conditions under which you would add or sell, so that a week like this one is not the thing deciding for you.",
+   "tags": [
+    "crypto",
+    "bitcoin",
+    "volatility",
+    "behaviour"
+   ],
+   "sources": [
+    {
+     "name": "Bitcoin and Ethereum prices, Kraken",
+     "url": "https://www.kraken.com"
+    },
+    {
+     "name": "Investments Playbook brief, 22 December 2026",
+     "url": "https://investmentsplaybook.com/brief/2026-12-22-paid-to-wait/"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Crude oil WTI",
+   "value": "$86.64",
+   "note": "22 Dec, up from $77.73 on 15 Dec"
+  },
+  {
+   "label": "10Y breakeven inflation",
+   "value": "2.17%",
+   "note": "24 Dec, market's expected inflation"
+  },
+  {
+   "label": "US 30Y mortgage",
+   "value": "7.21%",
+   "note": "Week to 24 Dec, up 6bp"
+  },
+  {
+   "label": "USD / INR",
+   "value": "92.95",
+   "note": "25 Dec, about 25.31 rupees per dirham"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$49,445.80",
+   "note": "25 Dec, about 9.1% above 22 Dec"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,636.99",
+   "note": "Per ounce, 25 Dec"
+  }
+ ],
+ "calendar": [],
+ "publishedAt": "2026-12-25T08:29:58.471Z",
+ "generatedBy": "claude-opus-5-5 (manual, no API key)"
+}
