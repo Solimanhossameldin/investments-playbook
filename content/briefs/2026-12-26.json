@@ -1,0 +1,121 @@
+{
+ "slug": "2026-12-26-rates-set-elsewhere",
+ "date": "2026-12-26",
+ "title": "Rates set elsewhere",
+ "emoji": "🏦",
+ "subtitle": "The yen at 161.89, mortgages under two central banks, and gold worth 85 ounces of silver.",
+ "subject": "A dollar buys 161.89 yen. Gold buys 85 ounces of silver.",
+ "readMinutes": 4,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "A dollar buys 161.89 yen",
+   "what_happened": "One US dollar bought 161.89 Japanese yen and 0.8637 Swiss francs on 26 December, according to ExchangeRate-API. The Federal Reserve's broad dollar index, which weighs the dollar against the currencies of major trading partners, stood at 125.88 on 18 December, up 0.08 percent on its previous reading. The US 2 year Treasury yield was 4.85 percent on 22 December.",
+   "what_it_means": "Money tends to flow towards the currency that pays more to hold. A two year US government bond paying 4.85 percent sets a high bar for any currency whose central bank pays less, and the yen has long been the classic example. That gap feeds the carry trade (borrowing cheap to hold higher yields): investors borrow in yen, convert to dollars and collect the difference. Each of those trades is a sale of yen, so the pressure lasts as long as the gap stays wide and the exchange rate stays calm. The risk sits in the unwind. When the gap narrows or markets turn nervous, many of those positions close at once, and a currency that drifted lower for months can recover sharply in days. The Swiss franc plays a different part: it is usually bought when investors want safety, so its rate tells you more about nerves than about yield.",
+   "what_it_means_for_you": "If you earn and spend in dirhams, the peg at 3.6725 means your money moves with the dollar against everything else. That makes Japanese or Swiss assets look cheap in your currency today, and the question is whether you are buying the asset or the exchange rate. This is the currency risk question: a foreign holding has two returns, the asset's and the currency's, and the second can erase the first. It is worth checking whether any fund you hold hedges its currency exposure, what that hedge costs each year, and whether a sudden yen recovery would help or hurt your position.",
+   "tags": [
+    "currency",
+    "fx",
+    "dollar",
+    "diversification"
+   ],
+   "sources": [
+    {
+     "name": "ExchangeRate-API",
+     "url": "https://www.exchangerate-api.com"
+    },
+    {
+     "name": "Federal Reserve Board via FRED, broad dollar index",
+     "url": "https://fred.stlouisfed.org/series/DTWEXBGS"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 2 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    }
+   ]
+  },
+  {
+   "heading": "Two central banks, two mortgages",
+   "what_happened": "The Bank of England held Bank Rate at 4 percent at its December meeting, according to its monetary policy summary. In the United States, Freddie Mac's average 30 year fixed mortgage rate was 7.21 percent on 24 December, with the 10 year Treasury yield at 5.02 percent on 22 December. On 26 December the dirham stood at 3.6725 to the dollar and a dollar bought 0.7819 pounds.",
+   "what_it_means": "For property, the borrowing rate that matters depends on which central bank your lender answers to. The UAE dirham is pegged to the dollar, so the Central Bank of the UAE generally moves its base rate in step with the Federal Reserve to keep the peg credible. Dubai mortgages are usually priced as a margin over EIBOR (the rate banks lend each other at), so they import American monetary policy whatever Dubai's own market is doing. UK mortgages follow the Bank of England instead, and fixed rate deals are priced off swap rates (market prices for locking in borrowing costs) that reflect where traders expect Bank Rate to go. That gives you two property markets running on two interest rate cycles, with no reason for them to turn at the same time. The American 30 year figure is a reminder of how far a mortgage can sit above the government rate beneath it.",
+   "what_it_means_for_you": "If you own or plan to buy in both Dubai and London, your financing costs are set by two committees that need not agree. This is the mortgage capacity question: the same income supports a different loan size depending on the rate, so a move in one market can change what you can borrow there without touching the other. A buyer converting dirhams into sterling also carries the exchange rate on the deposit and on every repayment. Before committing, it is worth asking which rate your loan is linked to, how long any fixed period lasts, and what the monthly payment looks like if that rate is one percentage point higher.",
+   "tags": [
+    "mortgage",
+    "rates",
+    "dubai",
+    "peg"
+   ],
+   "sources": [
+    {
+     "name": "Bank of England, December 2026 Monetary Policy Summary",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "name": "Freddie Mac via FRED, 30 year mortgage rate",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 10 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "ExchangeRate-API",
+     "url": "https://www.exchangerate-api.com"
+    }
+   ]
+  },
+  {
+   "heading": "One ounce of gold, 85 of silver",
+   "what_happened": "Gold was quoted at 3,636.99 dollars an ounce and silver at 42.62 dollars an ounce early on 26 December, both from gold-api.com. At those two prices, one ounce of gold buys about 85 ounces of silver. That figure is the gold to silver ratio, one of the oldest yardsticks in the metals market.",
+   "what_it_means": "The ratio compares two metals that sit side by side on a price screen but behave differently. Gold is held mainly as a store of value, by central banks and investors, so its price leans on real interest rates (returns after inflation) and on demand for safety. Silver draws a large share of its demand from industry, in electronics and solar panels, so it also answers to the economic cycle. Silver's market is far smaller, which means the same flow of money moves its price further, in both directions. A high ratio tells you investors are paying up for the monetary metal relative to the industrial one. It does not tell you which side will move to close the gap, or whether the gap closes at all, because the ratio has no fixed level it must return to.",
+   "what_it_means_for_you": "If you hold precious metals as a diversifier, the two are not interchangeable. Silver usually swings more than gold, so the same allocation brings larger moves, which makes this a position sizing question as much as a metals question. Treating the ratio as a signal to switch from one metal to the other is a bet that a historical relationship will hold, not a rule. At this ratio the same sum held as physical silver weighs about 85 times as much as it would in gold, which quietly turns storage into a fee question. It is worth checking what role metals play in your portfolio, whether you hold the metal or a fund that tracks it, and what each costs to keep.",
+   "tags": [
+    "metals",
+    "gold",
+    "volatility",
+    "diversification"
+   ],
+   "sources": [
+    {
+     "name": "gold-api.com",
+     "url": "https://api.gold-api.com"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "USD / JPY",
+   "value": "161.89",
+   "note": "Yen per dollar, ExchangeRate-API, 26 December"
+  },
+  {
+   "label": "US 2Y Treasury",
+   "value": "4.85%",
+   "note": "The bar other currencies must clear, 22 December"
+  },
+  {
+   "label": "US 30Y mortgage",
+   "value": "7.21%",
+   "note": "Freddie Mac weekly average, 24 December"
+  },
+  {
+   "label": "USD / GBP",
+   "value": "0.7819",
+   "note": "Pounds per dollar, 26 December"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,636.99/oz",
+   "note": "gold-api.com, early 26 December"
+  },
+  {
+   "label": "Silver",
+   "value": "$42.62/oz",
+   "note": "About 85 ounces per ounce of gold"
+  }
+ ],
+ "calendar": [],
+ "publishedAt": "2026-12-26T07:54:51.587Z",
+ "generatedBy": "claude (scheduled, no API key)"
+}
