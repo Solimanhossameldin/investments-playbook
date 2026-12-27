@@ -4,6 +4,12 @@
    "job": "fetch-wire",
    "status": "ok",
    "detail": "54 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
+   "ranAt": "2026-12-27T22:52:32.184Z"
+  },
+  {
+   "job": "fetch-wire",
+   "status": "ok",
+   "detail": "54 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
    "ranAt": "2026-12-27T19:00:39.208Z"
   },
   {
@@ -233,12 +239,6 @@
    "status": "ok",
    "detail": "19 figures refreshed",
    "ranAt": "2026-12-26T09:41:44.160Z"
-  },
-  {
-   "job": "fetch-wire",
-   "status": "ok",
-   "detail": "54 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
-   "ranAt": "2026-12-26T05:53:12.233Z"
   }
  ]
 }
