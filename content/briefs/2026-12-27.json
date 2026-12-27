@@ -1,0 +1,120 @@
+{
+ "slug": "2026-12-27-the-slow-lane",
+ "date": "2026-12-27",
+ "title": "The slow lane",
+ "emoji": "🐢",
+ "subtitle": "Euro pay deals, rents that trail prices, and what 5.41 percent for thirty years really locks in.",
+ "subject": "US prices fell in November. Rents rarely follow that fast.",
+ "readMinutes": 4,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "Pay deals at 2.7 percent",
+   "what_happened": "The European Central Bank's wage tracker, which follows pay settlements already agreed across the euro area, stands at 2.7 percent for 2027, according to an ECB release dated 18 December. On 27 December a dollar bought 0.9344 euros, according to ExchangeRate-API. Across the Atlantic, the US 10 year breakeven inflation rate, the inflation that bond prices imply, was 2.17 percent on 24 December.",
+   "what_it_means": "Wages are the slowest moving price in an economy, because most are fixed in contracts that are renegotiated only every so often. That makes them a strong guide to services inflation, where labour is the largest cost, and services are the part of inflation central banks find hardest to bring down. A tracker built from deals already signed tells the ECB how much labour cost is locked in before the year even begins, which is why it publishes one. Pay settling well above the ECB's inflation target leaves less room to cut interest rates, while pay settling close to it leaves more. Currencies tend to follow those expectations, because the gap between what two central banks pay on deposits helps decide where money flows. The US breakeven does a similar job from the bond market side, showing what investors expect American inflation to average over the next decade.",
+   "what_it_means_for_you": "If you hold euro bonds or euro cash, the figure that matters is what you keep after inflation, and wage deals shape that inflation for a year or more. This is the real return question, not the headline yield question. Sticky pay growth can support the euro while eroding the real value of a fixed coupon, so the same news can help one part of a holding and hurt another. Because the dirham tracks the dollar, a euro asset also carries the euro's moves against your home currency. It is worth checking whether a European fund you own hedges back to dollars and what that costs, how a fixed income holding would fare if eurozone inflation runs above target for longer, and whether any spending plans in euros quietly assume today's rate of 0.9344 will hold.",
+   "tags": [
+    "inflation",
+    "rates",
+    "currency"
+   ],
+   "sources": [
+    {
+     "name": "European Central Bank, wage tracker release",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html"
+    },
+    {
+     "name": "ExchangeRate-API",
+     "url": "https://www.exchangerate-api.com"
+    },
+    {
+     "name": "Federal Reserve Bank of St. Louis, 10 year breakeven",
+     "url": "https://fred.stlouisfed.org/series/T10YIE"
+    }
+   ]
+  },
+  {
+   "heading": "Prices dipped, rents run late",
+   "what_happened": "The seasonally adjusted US consumer price index, the government's main inflation gauge, slipped 0.08 percent in November to 337.2, according to Bureau of Labor Statistics data published through FRED. A monthly fall is rare in an index that mostly drifts upwards, and the reason it can happen sits in what the index measures and when.",
+   "what_it_means": "The headline index blends fast prices with slow ones. Fuel and many goods reprice within weeks, so they drive most of the month to month swings. Housing runs on a different clock. The US survey measures rent paid on existing leases, and those change only when a lease renews, so the housing component reflects the rental market with a long delay. A falling headline can therefore sit alongside rents that are still catching up with increases agreed months earlier. Dubai works on a similar clock for sitting tenants. Most residential leases run for a year, and an increase on renewal is limited by the Dubai Land Department's rental index, which compares the current rent with the average for similar homes in the area. New tenancies price at the market straight away. Renewals move towards it in steps, which is why the rent a landlord actually collects can trail asking rents in either direction.",
+   "what_it_means_for_you": "If you are a landlord, your income adjusts late and in steps, while some costs, such as service charges and maintenance, can reset every year. This is the net yield question, not the gross yield question: what counts is the rent left after charges, repairs and empty months, set against prices that may already have moved. If you are a tenant, renewal is the moment your rent meets the market, so where your unit sits against the rental index matters more to you than any national inflation figure. If you are comparing a Dubai flat with one in London or New York, check whether each yield you are quoted uses renewal rents or new letting rents, because the two can differ for longer than a single lease. It is also worth asking how many months of vacancy the figure assumes.",
+   "tags": [
+    "rents",
+    "yield",
+    "dubai",
+    "inflation"
+   ],
+   "sources": [
+    {
+     "name": "U.S. Bureau of Labor Statistics via FRED, CPI all items",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    },
+    {
+     "name": "Bureau of Labor Statistics, major economic indicators",
+     "url": "https://www.bls.gov/bls/"
+    }
+   ]
+  },
+  {
+   "heading": "5.41 percent for thirty years",
+   "what_happened": "The US 30 year Treasury yield was 5.41 percent on 22 December, against 5.02 percent for the 10 year, according to Treasury data published through FRED. The 10 year real yield, the return left after expected inflation, was 2.86 percent on the same day. A buyer at 5.41 percent locks in that income for three decades, provided they hold to the end.",
+   "what_it_means": "The mechanism is duration, a bond's sensitivity to interest rates. A bond's price is the present value of all its future payments, so the further away those payments sit, the more a change in yield moves the price today. A 30 year bond holds most of its value in distant payments, which is why its price can rise sharply when yields fall and drop sharply when they rise, often by far more than a year of interest. Held to maturity, those swings wash out and you collect the yield you bought. Sold early, you take whatever price the market offers that day. The real yield points to the second risk. The 5.41 percent is a nominal figure, so inflation running above expectations erodes its buying power every year without changing a single payment you receive.",
+   "what_it_means_for_you": "If you are drawing an income in retirement, or planning to, a long bond gives you certainty about the cash you receive and none about what that cash will buy. This is the sequence of returns problem in bond form: being forced to sell in a year when yields have jumped turns a paper loss into a real one. The trade-off is between locking in a known income now and keeping the flexibility to reinvest later at rates nobody can promise. It is worth checking when you are likely to need the money, whether the maturity of any bond or bond fund you hold matches that date, and how much of your planned income would survive a decade of inflation running above what the market currently expects. A bond fund never matures, so it behaves differently from a single bond held to the end.",
+   "tags": [
+    "duration",
+    "bonds",
+    "retirement",
+    "withdrawal"
+   ],
+   "sources": [
+    {
+     "name": "U.S. Treasury via FRED, 30 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS30"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 10 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 10 year real yield",
+     "url": "https://fred.stlouisfed.org/series/DFII10"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "USD / EUR",
+   "value": "0.9344",
+   "note": "Euros per dollar, 27 December"
+  },
+  {
+   "label": "10Y breakeven inflation",
+   "value": "2.17%",
+   "note": "US inflation priced by bonds, 24 December"
+  },
+  {
+   "label": "US CPI, all items",
+   "value": "337.2",
+   "note": "Down 0.08 percent in November"
+  },
+  {
+   "label": "US 30Y Treasury",
+   "value": "5.41%",
+   "note": "Long end, 22 December"
+  },
+  {
+   "label": "US 10Y Treasury",
+   "value": "5.02%",
+   "note": "Benchmark yield, 22 December"
+  },
+  {
+   "label": "US 10Y real yield",
+   "value": "2.86%",
+   "note": "After expected inflation, 22 December"
+  }
+ ],
+ "calendar": [],
+ "publishedAt": "2026-12-27T08:28:12.621992Z",
+ "generatedBy": "claude (scheduled, no API key)"
+}
