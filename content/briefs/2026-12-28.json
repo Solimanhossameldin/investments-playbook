@@ -1,0 +1,110 @@
+{
+ "slug": "2026-12-28-beating-the-hurdle",
+ "date": "2026-12-28",
+ "title": "Beating the hurdle",
+ "emoji": "⚖️",
+ "subtitle": "A trading rule from 2005 goes, a 4.85 percent bar for landlords, and the rupee seen from Dubai.",
+ "subject": "A 2005 trading rule is going. Your rent still has to beat 4.85%.",
+ "readMinutes": 4,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "The trade-through rule is going",
+   "what_happened": "The Securities and Exchange Commission said on 18 December that it had adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS, rules dating from 2005 that govern trading across American exchanges. Rule 611 stopped a trade going through at a worse price than the best quote displayed elsewhere, and Rule 610(e) restricted locked and crossed quotes, where one venue's bid meets or passes another venue's offer. The change takes effect 180 days after publication in the Federal Register, and the SEC says average retail execution quality is unlikely to change significantly.",
+   "what_it_means": "Since 2005, American share orders have been measured against the national best bid and offer, the NBBO, meaning the best displayed prices across every venue. Rule 611 made that price close to compulsory: a venue had to send your order on rather than fill it worse. The SEC's case is that this pushed exchanges to compete on tiny displayed quotes, spread trading across ever more venues and raised costs, and it expects large institutional orders to fill better without it. A large order cares more about how many shares it gets than about the price of the first hundred, so a venue may now offer a slightly worse quote for a much bigger fill. Brokers still owe you best execution, a separate duty to seek the most favourable terms reasonably available, and the SEC amended the NBBO definition to keep it intact as a benchmark.",
+   "what_it_means_for_you": "If you buy American shares or funds from the Gulf through an international broker, the useful question is how your order is routed, not whether a rule exists. This is the liquidity question: the quoted price is only what you pay if your order is small enough to fill at it. Check whether your broker publishes execution quality statistics, and whether you use limit orders, which cap the price you accept, rather than market orders, which take whatever is there. For a long term holder, the difference is likely to be small next to commissions and currency conversion, which is where the transaction cost framework usually finds the larger leak.",
+   "tags": [
+    "liquidity",
+    "equities",
+    "fees",
+    "transaction costs"
+   ],
+   "sources": [
+    {
+     "name": "Securities and Exchange Commission, rescission of Regulation NMS Rules 611 and 610(e)",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e"
+    }
+   ]
+  },
+  {
+   "heading": "The rent has to beat 4.85 percent",
+   "what_happened": "The US two year Treasury yield stood at 4.85 percent on 22 December, according to FRED. The Bank of England held Bank Rate at 4 percent in December, its Monetary Policy Summary says. The dirham stays fixed at 3.6725 to the dollar, and a dollar bought 0.782 pounds on 28 December, according to ExchangeRate-API.",
+   "what_it_means": "Every rental property competes with what your money could earn doing nothing difficult. For a Gulf buyer, the peg makes that comparison unusually direct. Dirhams convert to dollars at a fixed rate, so a two year Treasury is a dollar return with no exchange risk for a dirham earner, and it asks for no tenant, no service charge and no agent. For a buyer in Britain, the nearer alternative is sterling cash, which tracks Bank Rate, so the hurdle sits lower, around 4 percent, before any pound to dollar conversion enters the picture. A property is harder to sell, takes months to exit and costs real money to buy and leave, so it should earn more than the safe rate, not merely match it. That extra return is the premium for illiquidity and effort.",
+   "what_it_means_for_you": "This is the net yield question, not the gross yield question. A gross yield quoted on a Dubai apartment is annual rent divided by price. Your number is rent after service charges, empty months, maintenance and management, divided by the price plus what it cost to buy. If that net figure sits close to 4.85 percent, you are taking property risk for a return a Treasury pays without it, and the case rests on capital growth, which nobody can promise. A London buy to let faces the same test against a lower bar, then adds income tax and a mortgage rate that usually sits above Bank Rate. Before you compare two yields at all, ask which hurdle applies to your money, in the currency you will eventually spend.",
+   "tags": [
+    "yield",
+    "transaction costs",
+    "service charge",
+    "dubai",
+    "rates"
+   ],
+   "sources": [
+    {
+     "name": "U.S. Treasury via FRED, 2 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+     "name": "Bank of England, December 2026 Monetary Policy Summary",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "name": "ExchangeRate-API",
+     "url": "https://www.exchangerate-api.com"
+    }
+   ]
+  },
+  {
+   "heading": "25.32 rupees for each dirham",
+   "what_happened": "A dollar bought 92.9976 Indian rupees on 28 December, according to ExchangeRate-API. Because the dirham is fixed at 3.6725 to the dollar, that works out at about 25.32 rupees per dirham, or roughly 3,949 dirhams for every 100,000 rupees. That is a single day's snapshot, not a trend, and it is the rate before any bank or exchange house takes its margin.",
+   "what_it_means": "The peg means the dirham has no exchange rate of its own against the rupee. Whatever moves the dollar against the rupee moves the dirham by the same proportion on the same day: American interest rates, the dollar bill for India's oil imports, and money flowing into or out of Indian markets. For currency purposes, a Gulf salary paid in dirhams behaves like a dollar salary. So a family in Dubai with costs in India, a flat in Pune or school fees in Bengaluru, is running a dollar to rupee position whether or not it has ever opened a trading account. When the rupee weakens, each dirham sent home buys more. When it strengthens, the same transfer buys less, with nothing having changed in the UAE at all.",
+   "what_it_means_for_you": "This is the currency question in its plainest form: match the currency of what you own to the currency of what you will spend. If you plan to retire in India, rupee assets reduce that mismatch, and today's rate mainly sets how far a transfer goes now. If you plan to stay in the Gulf or move west, rupee holdings are a currency position layered on top of the property or deposit itself, and its returns arrive in a currency you may never spend. Before you remit for an Indian purchase, check where your spending will sit in ten years. Then check whether your residence status for Indian tax has changed, because that can alter how rent or interest from the asset is treated.",
+   "tags": [
+    "currency",
+    "peg",
+    "fx",
+    "tax"
+   ],
+   "sources": [
+    {
+     "name": "ExchangeRate-API",
+     "url": "https://www.exchangerate-api.com"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "US 2Y Treasury",
+   "value": "4.85%",
+   "note": "Safe dollar hurdle, 22 December"
+  },
+  {
+   "label": "US 10Y Treasury",
+   "value": "5.02%",
+   "note": "Benchmark yield, 22 December"
+  },
+  {
+   "label": "USD / AED",
+   "value": "3.6725",
+   "note": "The peg, unchanged, 28 December"
+  },
+  {
+   "label": "USD / INR",
+   "value": "92.9976",
+   "note": "Rupees per dollar, about 25.32 per dirham"
+  },
+  {
+   "label": "USD / GBP",
+   "value": "0.782",
+   "note": "Pounds per dollar, 28 December"
+  },
+  {
+   "label": "US 30Y mortgage rate",
+   "value": "7.21%",
+   "note": "Freddie Mac weekly average, 24 December"
+  }
+ ],
+ "calendar": [],
+ "publishedAt": "2026-12-28T06:34:10.634Z",
+ "generatedBy": "claude (scheduled, no API key)"
+}
