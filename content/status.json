@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "pipeline",
+   "status": "ok",
+   "detail": "update=success, deploy=success, submit=success",
+   "ranAt": "2026-12-28T11:10:26.993Z"
+  },
+  {
    "job": "indexnow",
    "status": "ok",
    "detail": "submitted 160 urls, HTTP 200",
@@ -233,12 +239,6 @@
    "status": "ok",
    "detail": "54 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
    "ranAt": "2026-12-26T21:27:26.384Z"
-  },
-  {
-   "job": "pipeline",
-   "status": "ok",
-   "detail": "update=success, deploy=success, submit=success",
-   "ranAt": "2026-12-26T18:38:04.793Z"
   }
  ]
 }
