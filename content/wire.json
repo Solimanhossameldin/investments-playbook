@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T11:42:14.734Z",
+ "fetchedAt": "2026-12-29T19:12:07.715Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -25,6 +25,15 @@
   }
  ],
  "items": [
+  {
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "published": "2026-12-29T19:00:00.000Z",
+   "source": "Federal Reserve",
+   "sourceLabel": "Press releases",
+   "category": "rates",
+   "feed": "fed-all"
+  },
   {
    "title": "Minutes of the Standards Advisory Panel - November 2026",
    "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
@@ -435,18 +444,18 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
    "published": "2026-12-09T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
+   "sourceLabel": "Press releases",
    "category": "rates",
-   "feed": "fed-monetary"
+   "feed": "fed-all"
   },
   {
    "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
@@ -465,24 +474,6 @@
    "sourceLabel": "News",
    "category": "rates",
    "feed": "boe"
-  },
-  {
-   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-   "published": "2026-12-08T14:06:33.000Z",
-   "source": "Securities and Exchange Commission",
-   "sourceLabel": "Press releases",
-   "category": "markets",
-   "feed": "sec"
-  },
-  {
-   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
-   "published": "2026-12-08T12:10:05.000Z",
-   "source": "Securities and Exchange Commission",
-   "sourceLabel": "Press releases",
-   "category": "markets",
-   "feed": "sec"
   }
  ]
 }
