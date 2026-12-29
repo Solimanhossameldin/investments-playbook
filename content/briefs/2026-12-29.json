@@ -1,0 +1,134 @@
+{
+ "slug": "2026-12-29-frozen-in-place",
+ "date": "2026-12-29",
+ "title": "Frozen in place",
+ "emoji": "🧊",
+ "subtitle": "A bank cushion held steady, the interest a payment plan hides, and thresholds inflation wears down.",
+ "subject": "Money due in two years is worth 9% less today.",
+ "readMinutes": 4,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "A capital cushion, held where it is",
+   "what_happened": "The Federal Reserve said on 21 December that the extra capital requirement it places on the largest and most complex American banks will stay at 2026 levels through 31 December 2027, until its final rule revising that requirement takes effect. The same day, the European Central Bank updated its macroprudential strategy, its rulebook for risks to the whole banking system, with a focus on building up releasable capital buffers. The US 10 year Treasury yielded 5.04 percent and the 30 year 5.43 percent on 24 December, according to FRED.",
+   "what_it_means": "Capital is the equity a bank funds itself with, the slice that absorbs losses before depositors do. Every extra dollar of capital required is balance sheet the bank cannot borrow against, so these rules shape how much it can lend, hold in bonds or pay out to shareholders. Holding the American surcharge steady gives the largest banks a known number for a year, which matters when they plan dividends and buybacks. The European approach works the other way round: a releasable buffer is capital built up in good times so that supervisors can switch it off in a downturn, letting banks keep lending while losses arrive. Large banks are also the dealers who make markets in government bonds, and the room on their balance sheets is part of how smoothly a 5 percent Treasury market trades when everyone wants to sell at once.",
+   "what_it_means_for_you": "This is a liquidity question, not a return question. If you hold bank shares, the capital rule is one input into how much cash can come back to you through dividends and buybacks, and a frozen requirement removes one uncertainty for 2027 without adding to the payout. If you hold bonds or bond funds, ask how the fund would meet redemptions on a bad day, because dealer capacity tends to be thinnest exactly when you would want it. And if your cash sits with a large bank, these cushions are part of what stands between that bank's losses and your deposit, which is worth weighing before you move money for a slightly higher rate elsewhere.",
+   "tags": [
+    "liquidity",
+    "buybacks",
+    "bonds",
+    "equities"
+   ],
+   "sources": [
+    {
+     "name": "Federal Reserve, capital requirement for the largest banks",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm"
+    },
+    {
+     "name": "European Central Bank, macroprudential strategy",
+     "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 10 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 30 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS30"
+    }
+   ]
+  },
+  {
+   "heading": "What a payment plan is really worth",
+   "what_happened": "The average US 30 year fixed mortgage rate was 7.21 percent in Freddie Mac's survey for the week to 24 December, according to FRED. The US two year Treasury yielded 4.85 percent on the same day. At 7.21 percent, a 100,000 dollar loan repaid over thirty years costs about 679 dollars a month, or roughly 244,600 dollars in total repayments.",
+   "what_it_means": "Money you pay later is worth less than money you pay today, and the gap widens as interest rates rise. That is why an off-plan payment plan in Dubai, where you pay in instalments through construction and often after handover, is a form of financing even though no interest appears on the schedule. Take a hypothetical instalment of 1,000,000 dirhams due in two years. Discounted at the 4.85 percent two year dollar rate, a sensible reference because the dirham is pegged to the dollar, that payment is worth about 909,600 dirhams today. Discounted at 7.21 percent, closer to what an American home buyer pays to borrow, it is worth about 870,000 dirhams. In the United States the buyer pays for time openly, as mortgage interest. In an off-plan plan the developer either carries that cost or builds it into the price, and the schedule alone will not tell you which.",
+   "what_it_means_for_you": "The question is not whether a payment plan is generous but who is paying for the time. If an off-plan unit is priced well above a comparable ready unit, part of that premium may simply be interest the schedule hides, and the arithmetic above gives you a way to size it. Compare the present value of the instalments, what they are worth in today's money, with the ready price, rather than comparing headline totals. Check, too, what happens if you need a mortgage at handover instead of the plan, because the rate available then decides whether the deferral was cheap or merely postponed.",
+   "tags": [
+    "off-plan",
+    "mortgage",
+    "dubai",
+    "peg"
+   ],
+   "sources": [
+    {
+     "name": "Freddie Mac via FRED, 30 year mortgage rate",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 2 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+     "name": "ExchangeRate-API, USD / AED",
+     "url": "https://www.exchangerate-api.com"
+    }
+   ]
+  },
+  {
+   "heading": "More than 20 thresholds, fixed in dollars",
+   "what_happened": "The Federal Reserve invited comment on 17 December on a proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy. The US consumer price index stood at 337.2 in November, according to Bureau of Labor Statistics data published through FRED. The 10 year breakeven inflation rate, the inflation the bond market is pricing, was 2.17 percent on 28 December.",
+   "what_it_means": "A threshold written as a fixed number of dollars shrinks a little every year in real terms, because the same figure buys less. Rules meant to catch only large banks slowly start catching smaller ones, simply because prices and balance sheets grow while the line stays where it was drawn. The household version is called bracket creep: a fixed tax band captures more people as pay rises with inflation. The arithmetic compounds quietly. If inflation ran at the 2.17 percent the bond market is pricing, a fixed amount would keep about 90 percent of its buying power after five years and about 81 percent after ten. Nothing noticeable happens in any single year, which is exactly why fixed numbers get left alone for so long, and why a regulator updating twenty of them at once counts as housekeeping rather than news.",
+   "what_it_means_for_you": "Look for the fixed numbers in your own plans. A rent written into a multi-year lease, an emergency fund sized years ago, a retirement withdrawal set in dirhams or pounds, and tax allowances in any country where you still file all erode the same way unless someone updates them. For a withdrawal plan this is the gap between a nominal income and a real one, and it decides whether year fifteen of retirement feels like year one. Ask which of your numbers are indexed to inflation, which are reviewed on a schedule, and which have simply not been touched since the day you set them.",
+   "tags": [
+    "inflation",
+    "tax",
+    "retirement",
+    "withdrawal"
+   ],
+   "sources": [
+    {
+     "name": "Federal Reserve, fixed-dollar thresholds proposal",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm"
+    },
+    {
+     "name": "U.S. Bureau of Labor Statistics via FRED, CPI",
+     "url": "https://fred.stlouisfed.org/series/CPIAUCSL"
+    },
+    {
+     "name": "Federal Reserve Bank of St. Louis, 10 year breakeven",
+     "url": "https://fred.stlouisfed.org/series/T10YIE"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "US 30Y mortgage rate",
+   "value": "7.21%",
+   "note": "Freddie Mac average, week to 24 December"
+  },
+  {
+   "label": "US 2Y Treasury",
+   "value": "4.85%",
+   "note": "The discount rate behind the payment plan sums, 24 December"
+  },
+  {
+   "label": "US 10Y Treasury",
+   "value": "5.04%",
+   "note": "Treasury via FRED, 24 December"
+  },
+  {
+   "label": "US 30Y Treasury",
+   "value": "5.43%",
+   "note": "Treasury via FRED, 24 December"
+  },
+  {
+   "label": "10Y breakeven inflation",
+   "value": "2.17%",
+   "note": "Inflation the bond market prices, 28 December"
+  },
+  {
+   "label": "US CPI, all items",
+   "value": "337.2",
+   "note": "November index level, BLS via FRED"
+  }
+ ],
+ "calendar": [
+  {
+   "day": "Friday 1 January",
+   "event": "New Year's Day: US, UK and euro area markets closed"
+  }
+ ],
+ "publishedAt": "2026-12-29T08:21:58.763Z",
+ "generatedBy": "claude (scheduled, no API key)"
+}
