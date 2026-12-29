@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-29T03:35:51.021Z",
+ "fetchedAt": "2026-12-29T11:42:14.734Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -25,6 +25,15 @@
   }
  ],
  "items": [
+  {
+   "title": "Minutes of the Standards Advisory Panel - November 2026",
+   "url": "https://www.bankofengland.co.uk/minutes/2026/november/standards-advisory-panel-november-2026",
+   "published": "2026-12-29T09:52:26.000Z",
+   "source": "Bank of England",
+   "sourceLabel": "News",
+   "category": "rates",
+   "feed": "boe"
+  },
   {
    "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
@@ -474,15 +483,6 @@
    "sourceLabel": "Press releases",
    "category": "markets",
    "feed": "sec"
-  },
-  {
-   "title": "Philip R. Lane: Interview with Le Monde",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261208~e1478da05e.en.html",
-   "published": "2026-12-08T07:30:00.000Z",
-   "source": "European Central Bank",
-   "sourceLabel": "Press",
-   "category": "rates",
-   "feed": "ecb"
   }
  ]
 }
