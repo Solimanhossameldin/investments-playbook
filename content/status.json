@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "indexnow",
+   "status": "ok",
+   "detail": "submitted 160 urls, HTTP 200",
+   "ranAt": "2026-12-30T01:51:31.555Z"
+  },
+  {
    "job": "mail-audit",
    "status": "skipped",
    "detail": "no api key",
@@ -233,12 +239,6 @@
    "status": "ok",
    "detail": "submitted 160 urls, HTTP 200",
    "ranAt": "2026-12-28T00:59:11.902Z"
-  },
-  {
-   "job": "mail-audit",
-   "status": "skipped",
-   "detail": "no api key",
-   "ranAt": "2026-12-28T00:58:36.044Z"
   }
  ]
 }
