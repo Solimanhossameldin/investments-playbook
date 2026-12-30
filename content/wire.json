@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-30T15:26:31.459Z",
+ "fetchedAt": "2026-12-30T21:35:26.588Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -25,6 +25,15 @@
   }
  ],
  "items": [
+  {
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "published": "2026-12-30T19:00:00.000Z",
+   "source": "Federal Reserve",
+   "sourceLabel": "Press releases",
+   "category": "rates",
+   "feed": "fed-all"
+  },
   {
    "title": "Major Economic Indicators Latest Numbers",
    "url": "https://www.bls.gov/bls/",
@@ -434,33 +443,6 @@
    "title": "Frank Elderson: Interview with Milano Finanza",
    "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
    "published": "2026-12-10T07:00:00.000Z",
-   "source": "European Central Bank",
-   "sourceLabel": "Press",
-   "category": "rates",
-   "feed": "ecb"
-  },
-  {
-   "title": "Federal Reserve issues FOMC statement",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "published": "2026-12-09T19:00:00.000Z",
-   "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
-   "category": "rates",
-   "feed": "fed-monetary"
-  },
-  {
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "published": "2026-12-09T19:00:00.000Z",
-   "source": "Federal Reserve",
-   "sourceLabel": "Monetary policy",
-   "category": "rates",
-   "feed": "fed-monetary"
-  },
-  {
-   "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
-   "url": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
-   "published": "2026-12-09T17:30:00.000Z",
    "source": "European Central Bank",
    "sourceLabel": "Press",
    "category": "rates",
