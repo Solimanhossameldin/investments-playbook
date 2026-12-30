@@ -1,0 +1,117 @@
+{
+ "slug": "2026-12-30-mostly-real",
+ "date": "2026-12-30",
+ "title": "Mostly real",
+ "emoji": "🔍",
+ "subtitle": "A 10 year yield that is mostly real, a mortgage inflation will not shrink, and ether priced in bitcoin.",
+ "subject": "The 10 year pays 5.04%. Only 2.18 of it is for inflation.",
+ "readMinutes": 4,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "Most of 5.04 percent is real",
+   "what_happened": "The US 10 year Treasury yielded 5.04 percent on 28 December, according to Treasury data published through FRED. The 10 year real yield, the return left after expected inflation, was 2.87 percent the same day, and the 10 year breakeven inflation rate stood at 2.18 percent on 29 December. Put together, a little over two fifths of the headline yield is compensation for expected inflation and the rest is real return.",
+   "what_it_means": "The breakeven rate is not a survey. It is the gap between an ordinary Treasury and an inflation-linked one (a bond whose payments rise with prices) of the same maturity, so it is the inflation rate at which the two would pay the same. That is why the pieces roughly add up: 2.87 plus 2.18 lands within a hundredth of 5.04, with the difference down to the figures coming from different days. The split matters because the two parts move for different reasons. A rise in the breakeven says traders expect more inflation. A rise in the real yield says money itself has become more expensive, whatever prices do, and that is the part that weighs on the value of shares, property and anything else priced off future cash. The UK runs the same experiment with index-linked gilts, and the Bank of England posted a notice on index-linked Treasury stock this month.",
+   "what_it_means_for_you": "When you read that bond yields are high, the useful question is which part is high. Today the answer from these figures is mostly the real part, which is the part that raises the bar every other asset has to clear. If you compare an investment's expected return with the 10 year yield, check whether that return is stated before or after inflation, and compare like with like: a nominal return against 5.04, a real one against 2.87. This is the real rates question rather than the headline rates question, and it is also the starting point of the equity risk premium, the extra return shares are supposed to pay over safe bonds.",
+   "tags": [
+    "real rates",
+    "inflation",
+    "bonds",
+    "equity risk premium"
+   ],
+   "sources": [
+    {
+     "name": "FRED: 10 year Treasury yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "FRED: 10 year real yield",
+     "url": "https://fred.stlouisfed.org/series/DFII10"
+    },
+    {
+     "name": "FRED: 10 year breakeven inflation",
+     "url": "https://fred.stlouisfed.org/series/T10YIE"
+    },
+    {
+     "name": "Bank of England: Index-linked Treasury Stock",
+     "url": "https://www.bankofengland.co.uk/news/2026/december/index-linked-treasury-stock-dec-2026"
+    }
+   ]
+  },
+  {
+   "heading": "Inflation will not pay the mortgage",
+   "what_happened": "Freddie Mac's average US 30 year fixed mortgage rate was 7.21 percent in the week to 24 December, according to FRED. The 10 year breakeven inflation rate, the market's implied inflation expectation, was 2.18 percent on 29 December. Subtract one from the other and a fixed rate borrower faces a cost of roughly 5 percent a year after expected inflation.",
+   "what_it_means": "A familiar line in property is that inflation erodes your debt, so borrowing to buy is a hedge. It is half true. A fixed loan is set in money, so rising prices do shrink its real weight: at 2.18 percent a year, a sum owed in ten years is worth about a fifth less in today's money. But lenders know this too, and the expected inflation is already built into the rate they charge. What actually works in the borrower's favour is inflation above what was expected when the loan was priced, and inflation below it works against you. In the Gulf the picture is less tidy. Dubai mortgages are usually priced over EIBOR (the rate banks lend each other at), which follows dollar rates because of the peg, while the rents and prices you hope will rise follow the local economy, which has its own inflation that is not in these figures. Two different clocks are running on the two sides of the loan.",
+   "what_it_means_for_you": "If inflation features in your case for buying with a mortgage, ask what inflation you are assuming and how it compares with what the rate already prices in. The question to test is whether the property's net yield plus its real price growth beats the real cost of the debt, not whether inflation exists. A variable rate loan, common in Dubai, can reprice upwards if inflation surprises and policy rates respond, so the protection a fixed loan gives against surprises is weaker there. This is the net yield question, applied to the borrowing side as well as the rent.",
+   "tags": [
+    "mortgage",
+    "inflation",
+    "real rates",
+    "dubai"
+   ],
+   "sources": [
+    {
+     "name": "FRED: Freddie Mac 30 year fixed mortgage rate",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "FRED: 10 year breakeven inflation",
+     "url": "https://fred.stlouisfed.org/series/T10YIE"
+    }
+   ]
+  },
+  {
+   "heading": "0.032 bitcoin for one ether",
+   "what_happened": "Ether traded at 1,539.81 dollars and bitcoin at 48,143.30 dollars on Kraken early on 30 December. That puts one ether at about 0.032 bitcoin, or roughly 31.3 ether to the bitcoin. Kraken's latest change figures were close to identical: 0.25 percent for bitcoin and 0.24 percent for ether.",
+   "what_it_means": "Pricing one coin in the other strips out the dollar and shows only how the two are moving against each other. The matching change figures are one snapshot, not proof, but they illustrate how closely the two largest crypto assets tend to travel. Both are traded by largely the same pool of buyers, through many of the same exchanges and funds, and both respond to the same forces, including dollar interest rates and the general appetite for risk. When that shared tide comes in or goes out, it tends to swamp the differences in what each network does. Correlation, the degree two prices move together, is what decides whether holding two assets spreads your risk or simply doubles it. A second coin can still differ in its own risks, such as changes to its network or how its supply is issued, but those differences tend to show up over years rather than on a typical trading day.",
+   "what_it_means_for_you": "If you hold both coins believing you are diversified, check how they have behaved together in falls, since that is when diversification is supposed to help and when correlations in risky assets tend to rise. Owning several crypto assets can leave your overall exposure much the same as owning one, sized up. The more useful questions may be what share of your wealth sits in the crypto bucket as a whole and how you would cope with a large drawdown, a fall from peak to trough, across all of it at once. This is the diversification question, and the answer depends on how assets move together, not on how many you own.",
+   "tags": [
+    "crypto",
+    "correlation",
+    "diversification",
+    "drawdown"
+   ],
+   "sources": [
+    {
+     "name": "Kraken",
+     "url": "https://www.kraken.com"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "US 10Y Treasury",
+   "value": "5.04%",
+   "note": "Treasury via FRED, 28 December"
+  },
+  {
+   "label": "US 10Y real yield",
+   "value": "2.87%",
+   "note": "Return after expected inflation, 28 December"
+  },
+  {
+   "label": "10Y breakeven inflation",
+   "value": "2.18%",
+   "note": "Inflation priced into bonds, 29 December"
+  },
+  {
+   "label": "US 30Y mortgage rate",
+   "value": "7.21%",
+   "note": "Freddie Mac weekly average, 24 December"
+  },
+  {
+   "label": "Ether",
+   "value": "$1,539.81",
+   "note": "Kraken, early 30 December"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$48,143.30",
+   "note": "About 31.3 ether, Kraken, 30 December"
+  }
+ ],
+ "calendar": [],
+ "publishedAt": "2026-12-30T06:08:03.000Z",
+ "generatedBy": "claude (scheduled, no API key)"
+}
