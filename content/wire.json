@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T09:13:09.992Z",
+ "fetchedAt": "2026-12-31T17:16:20.559Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -420,24 +420,6 @@
    "sourceLabel": "News",
    "category": "rates",
    "feed": "boe"
-  },
-  {
-   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
-   "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
-   "published": "2026-12-10T16:45:00.000Z",
-   "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
-   "category": "rates",
-   "feed": "fed-all"
-  },
-  {
-   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
-   "url": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
-   "published": "2026-12-10T14:57:00.000Z",
-   "source": "Securities and Exchange Commission",
-   "sourceLabel": "Press releases",
-   "category": "markets",
-   "feed": "sec"
   }
  ]
 }
