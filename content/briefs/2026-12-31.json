@@ -1,0 +1,121 @@
+{
+ "slug": "2026-12-31-prices-on-paper",
+ "date": "2026-12-31",
+ "title": "Prices on paper",
+ "emoji": "🧾",
+ "subtitle": "Year-end prints in thin markets, property values that lag, and gold at 416 dirhams a gram.",
+ "subject": "Gold is 416 dirhams a gram at spot. You will not pay that.",
+ "readMinutes": 4,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "The last print of the year",
+   "what_happened": "The year's final prices are being set in a quiet week. Gold stood at 3,527.26 dollars an ounce early on 31 December, according to gold-api.com, and bitcoin traded at 50,895.3 dollars on Kraken, up 1.9 percent on its previous reading. The US 10 year Treasury yield was 5.07 percent on 29 December, and the Federal Reserve published the minutes of its 8 and 9 December meeting a day later, on 30 December.",
+   "what_it_means": "The last week of December is one of the thinnest of the year for trading. Many desks run with skeleton staff, so fewer buyers and sellers stand ready on each side, and a modest order can move a price further than it would in March. That matters more than usual, because 31 December is the date most annual statements, fund factsheets and tax calculations are built from. A price set in a thin market becomes the official record for the next twelve months. Some funds also adjust holdings before the year closes so their reports look tidier, a habit known as window dressing (cosmetic trades before reporting dates). The Fed minutes add one more variable: they record a debate held three weeks ago, and markets sometimes reprice on the tone of that debate rather than on anything new.",
+   "what_it_means_for_you": "Your year-end statement is one snapshot, taken on a day when markets were at their least representative. Before you judge a holding's year, or decide to rebalance (reset a portfolio to its target mix), it is worth checking how much of the result rests on the last few sessions. This is the liquidity question: a price is only as good as the volume behind it. If any tax figure you owe depends on a 31 December valuation, check which source and which time of day your provider uses, because a price taken at the close and one taken mid-morning can differ.",
+   "tags": [
+    "liquidity",
+    "behaviour",
+    "volatility",
+    "rates"
+   ],
+   "sources": [
+    {
+     "name": "gold-api.com, gold spot",
+     "url": "https://api.gold-api.com"
+    },
+    {
+     "name": "Kraken, bitcoin",
+     "url": "https://www.kraken.com"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 10 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "Federal Reserve, FOMC minutes, 8 and 9 December 2026",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    }
+   ]
+  },
+  {
+   "heading": "A valuation is an old price",
+   "what_happened": "The average 30 year fixed mortgage rate in the United States was 7.21 percent in the week to 24 December, according to Freddie Mac, up 0.84 percent on the previous weekly reading. In Dubai the dirham is held at 3.6725 to the dollar, so local borrowing costs tend to follow US rates. In both places, the value printed next to a home on a year-end statement will be an estimate, not a price anyone has paid.",
+   "what_it_means": "A share has a price every second. A home has one only on the day it sells. Everything in between is a valuation, built from comparable sales (recent prices for similar homes nearby), and those sales are by definition in the past. When borrowing is expensive, fewer owners sell, because moving means giving up a cheaper loan or taking on a dearer one, so the pool of recent comparables thins out. Valuations then lean on older deals and move more slowly than the market itself, an effect called appraisal smoothing (estimates lagging real prices). Dubai has an advantage here: the Dubai Land Department publishes registered transactions, so comparables are more plentiful. Off-plan units are the exception, because the recorded price is a contract for something not yet built.",
+   "what_it_means_for_you": "The figure next to your property on a net worth summary is probably smoother than reality, and that flatters any comparison with your shares or bonds. Property can look less volatile simply because it is priced less often. This is the valuation question: the useful number is what a buyer would pay this month after costs, not what an index or an online estimate says. Before treating a valuation as fact, it is worth asking how many sales it rests on, how old they are, and whether any were off-plan contracts rather than completed homes. A bank valuation for a remortgage answers a different question again.",
+   "tags": [
+    "property",
+    "dubai",
+    "volatility",
+    "mortgage"
+   ],
+   "sources": [
+    {
+     "name": "Freddie Mac via FRED, 30 year mortgage rate",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "ExchangeRate-API, USD/AED",
+     "url": "https://www.exchangerate-api.com"
+    }
+   ]
+  },
+  {
+   "heading": "416.48 dirhams a gram",
+   "what_happened": "Gold was quoted at 3,527.26 dollars per troy ounce early on 31 December, according to gold-api.com. A troy ounce is 31.1035 grams and the dirham is pegged at 3.6725 to the dollar, so that spot price works out at 416.48 dirhams for a gram of pure gold. That is the wholesale figure, before any shop, refiner or dealer takes a cut.",
+   "what_it_means": "Spot is the price for large bars traded between professionals. What you pay at a counter sits on top of it in layers. There is a dealer premium, which is larger for small bars and coins because they cost more to make per gram. Jewellery adds making charges, often quoted per gram, and purity matters too: 22 carat gold is about 91.7 percent pure, so a gram of it holds less gold than a gram of 24 carat. VAT can also apply, depending on what you buy. When you sell, the process runs in reverse and the buyer offers below spot. The gap between what you pay and what you would receive on the same day is the real cost of owning physical gold.",
+   "what_it_means_for_you": "If you hold gold as a store of value, the round trip matters more than the headline price. Every dirham of premium is ground the price has to make up before you break even, and you carry that cost from the first day. This is the transaction costs question, and it applies to gold just as it does to property. It is worth checking the per-gram price you actually paid against spot on that day, the buy-back rate the same shop offers, and whether a bar, a coin or a fund that tracks the price suits the reason you hold it. Jewellery is a fine thing to own; it is simply an expensive way to own gold.",
+   "tags": [
+    "transaction costs",
+    "gold",
+    "fees",
+    "peg"
+   ],
+   "sources": [
+    {
+     "name": "gold-api.com, gold spot",
+     "url": "https://api.gold-api.com"
+    },
+    {
+     "name": "ExchangeRate-API, USD/AED",
+     "url": "https://www.exchangerate-api.com"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "Gold",
+   "value": "$3,527.26/oz",
+   "note": "gold-api.com, early 31 December"
+  },
+  {
+   "label": "Gold per gram",
+   "value": "AED 416.48",
+   "note": "Spot, pure gold, at the 3.6725 peg"
+  },
+  {
+   "label": "US 30Y mortgage",
+   "value": "7.21%",
+   "note": "Freddie Mac weekly average, 24 December"
+  },
+  {
+   "label": "US 10Y Treasury",
+   "value": "5.07%",
+   "note": "29 December, up 0.6% on previous reading"
+  },
+  {
+   "label": "Bitcoin",
+   "value": "$50,895.30",
+   "note": "Kraken, 31 December, up 1.9%"
+  },
+  {
+   "label": "USD / AED",
+   "value": "3.6725",
+   "note": "The peg that ties dirham costs to dollars"
+  }
+ ],
+ "calendar": [],
+ "publishedAt": "2026-12-31T06:35:13.292Z",
+ "generatedBy": "claude (scheduled, no API key)"
+}
