@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-12-31T01:58:15.546Z",
+ "fetchedAt": "2026-12-31T09:13:09.992Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -30,9 +30,9 @@
    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
    "published": "2026-12-30T19:00:00.000Z",
    "source": "Federal Reserve",
-   "sourceLabel": "Press releases",
+   "sourceLabel": "Monetary policy",
    "category": "rates",
-   "feed": "fed-all"
+   "feed": "fed-monetary"
   },
   {
    "title": "Major Economic Indicators Latest Numbers",
@@ -438,15 +438,6 @@
    "sourceLabel": "Press releases",
    "category": "markets",
    "feed": "sec"
-  },
-  {
-   "title": "Frank Elderson: Interview with Milano Finanza",
-   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
-   "published": "2026-12-10T07:00:00.000Z",
-   "source": "European Central Bank",
-   "sourceLabel": "Press",
-   "category": "rates",
-   "feed": "ecb"
   }
  ]
 }
