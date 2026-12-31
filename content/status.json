@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "pipeline",
+   "status": "ok",
+   "detail": "update=success, deploy=success, submit=success",
+   "ranAt": "2026-12-31T10:31:58.432Z"
+  },
+  {
    "job": "indexnow",
    "status": "ok",
    "detail": "submitted 165 urls, HTTP 200",
@@ -233,12 +239,6 @@
    "status": "skipped",
    "detail": "no api key",
    "ranAt": "2026-12-30T01:50:54.965Z"
-  },
-  {
-   "job": "mail-daily-brief",
-   "status": "skipped",
-   "detail": "No brief written for 2026-12-30, so there is nothing to send.",
-   "ranAt": "2026-12-30T01:50:54.909Z"
   }
  ]
 }
