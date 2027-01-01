@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2027-01-01T03:32:23.247Z",
+ "fetchedAt": "2027-01-01T11:52:28.884Z",
  "sourcesTotal": 7,
  "sourcesOk": 7,
  "retired": [
@@ -411,15 +411,6 @@
    "sourceLabel": "Press releases",
    "category": "markets",
    "feed": "sec"
-  },
-  {
-   "title": "New rules ensure safeguards for insurers’ use of funded reinsurance",
-   "url": "https://www.bankofengland.co.uk/news/2026/december/new-rules-ensure-safeguards-for-insurers-use-of-funded-reinsurance",
-   "published": "2026-12-11T10:00:00.000Z",
-   "source": "Bank of England",
-   "sourceLabel": "News",
-   "category": "rates",
-   "feed": "boe"
   }
  ]
 }
