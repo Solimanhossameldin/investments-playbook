@@ -1,0 +1,134 @@
+{
+ "slug": "2027-01-01-mind-the-gaps",
+ "date": "2027-01-01",
+ "title": "Mind the gaps",
+ "emoji": "📏",
+ "subtitle": "A thin reward for lending longer, the 2.19 point mortgage gap, and silver measured in gold.",
+ "subject": "Ten years of lending pays 0.23 points more than two.",
+ "readMinutes": 4,
+ "author": "Soliman Hossameldin",
+ "items": [
+  {
+   "heading": "A thin reward for lending longer",
+   "what_happened": "The US 2 year Treasury yield stood at 4.83 percent on 30 December, the 10 year at 5.06 percent and the 30 year at 5.47 percent, according to FRED. That leaves the 10 year just 0.23 percentage points above the 2 year. The Bank of England held Bank Rate at 4 percent in December, and the Federal Reserve published the minutes of its 8 and 9 December meeting on 30 December.",
+   "what_it_means": "The line joining short and long yields is called the curve (yields plotted by loan length). The 2 year yield mostly reflects where investors expect the Fed's policy rate to sit over the next two years. The 10 year adds something on top: payment for tying money up through eight more years of uncertainty, known as the term premium (extra pay for lending longer). When that extra pay is thin, as a 0.23 point gap suggests, the market is either expecting short rates to stay near current levels, or charging little for the uncertainty, or some mix of the two. The curve alone cannot tell you which. The 30 year, at 5.47 percent, shows the extra pay does widen further out, which is the usual shape. Because the dirham is pegged to the dollar, this same curve tends to shape dirham deposit and borrowing rates in the UAE.",
+   "what_it_means_for_you": "If you hold cash or short bonds and are weighing a move into longer ones, this is the duration question: how much extra yield you are paid for how much extra price risk. At these levels, stepping from two years to ten adds 0.23 points of yield but makes the bond's price far more sensitive to any move in rates, because a longer bond locks in its coupon for longer. That trade may still suit you if you want an income fixed for a decade, or if you expect rates to fall. It suits you less if the money may be needed sooner. Worth checking: the maturities of what you already hold, and whether your reason for going longer is the yield or the lock.",
+   "tags": [
+    "curve",
+    "duration",
+    "rates",
+    "bonds"
+   ],
+   "sources": [
+    {
+     "name": "U.S. Treasury via FRED, 2 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 10 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 30 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS30"
+    },
+    {
+     "name": "Bank of England, December 2026 Monetary Policy Summary",
+     "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+    },
+    {
+     "name": "Federal Reserve, FOMC minutes, 8 and 9 December 2026",
+     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm"
+    }
+   ]
+  },
+  {
+   "heading": "Why a mortgage costs 2.19 points more",
+   "what_happened": "The average 30 year fixed mortgage rate in the United States was 7.25 percent in the Freddie Mac survey dated 31 December, while the 10 year Treasury yield was 5.06 percent on 30 December. That puts the typical American home loan 2.19 percentage points above the government's own borrowing cost. In the UAE the dirham stays pegged at 3.6725 to the dollar, and the US 2 year yield was 4.83 percent on 30 December.",
+   "what_it_means": "US mortgage rates are priced off the 10 year yield rather than the 30 year, because most American mortgages are repaid or refinanced long before their full term. The gap on top covers three things: the lender's costs and profit, the risk that some borrowers default, and the borrower's right to repay early when rates fall, which leaves the lender reinvesting at lower yields. That last element, prepayment risk (early repayment hurting the lender), is why the gap tends to widen when rates are jumpy. Dubai works differently. Most UAE home loans are fixed for a short period and then float against EIBOR (the rate UAE banks lend each other), and because of the peg EIBOR tends to track short US rates. So a Dubai borrower's benchmark sits nearer the 2 year yield than the 10 year, and a thirty year fixed rate of the American kind is rarely on offer.",
+   "what_it_means_for_you": "If you are comparing a Dubai mortgage with a loan in the US or the UK, you are comparing different products, not just different rates. A long fixed rate buys certainty for decades, and you pay a spread for it. A short fix followed by a floating rate usually looks cheaper at the start but hands the rate risk back to you at every reset. This is the mortgage capacity question: what monthly payment you could still carry if the rate at your next reset were higher than today's. Worth checking: the date your fixed period ends, which benchmark your loan floats against, the margin your bank adds on top of it, and any fee for switching lender.",
+   "tags": [
+    "mortgage",
+    "dubai",
+    "peg",
+    "rates"
+   ],
+   "sources": [
+    {
+     "name": "Freddie Mac via FRED, 30 year mortgage rate",
+     "url": "https://fred.stlouisfed.org/series/MORTGAGE30US"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 10 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS10"
+    },
+    {
+     "name": "U.S. Treasury via FRED, 2 year yield",
+     "url": "https://fred.stlouisfed.org/series/DGS2"
+    },
+    {
+     "name": "ExchangeRate-API, USD / AED",
+     "url": "https://www.exchangerate-api.com"
+    }
+   ]
+  },
+  {
+   "heading": "84.7 ounces of silver for one of gold",
+   "what_happened": "Gold was 3,577.63 dollars an ounce and silver 42.26 dollars an ounce early on 1 January, according to gold-api.com. Divide one by the other and a single ounce of gold buys about 84.7 ounces of silver. Traders call this the gold to silver ratio, and it is one of the oldest yardsticks in the metals market.",
+   "what_it_means": "Gold and silver are often bought for the same reason, as a store of value outside any currency, but they are not the same asset. Most gold demand comes from jewellery, investors and central banks. A large share of silver goes into industry, in solar panels, electronics and batteries, so its price also follows factory demand. The silver market is much smaller too, which means the same flow of money moves its price further in both directions. The ratio therefore tends to rise when investors want safety more than growth, and to fall when industrial demand and risk appetite pick up. It is a reading of mood as much as of metal. Whether 84.7 looks high or low depends entirely on the period you compare it with, and there is no rule that says the ratio must return to any particular level.",
+   "what_it_means_for_you": "If you hold precious metals as a hedge, this is the diversification question: does the second holding behave differently from the first, or just more violently? Silver in place of gold is not a cheaper version of the same protection. It is a more volatile position that leans partly on the industrial cycle, so it can fall at exactly the moments you wanted a hedge to hold steady. Worth checking: what role metals play in your portfolio, how large a swing you could live with on that slice, and whether the dealer's spread on silver, which can be wider than on gold for small bars and coins, eats into any case for switching from one to the other.",
+   "tags": [
+    "metals",
+    "gold",
+    "diversification",
+    "volatility"
+   ],
+   "sources": [
+    {
+     "name": "gold-api.com, gold and silver spot",
+     "url": "https://api.gold-api.com"
+    }
+   ]
+  }
+ ],
+ "numbers": [
+  {
+   "label": "US 2Y Treasury",
+   "value": "4.83%",
+   "note": "30 December, a rough guide to expected policy rates"
+  },
+  {
+   "label": "US 10Y Treasury",
+   "value": "5.06%",
+   "note": "30 December, only 0.23 points above the 2 year"
+  },
+  {
+   "label": "US 30Y Treasury",
+   "value": "5.47%",
+   "note": "30 December, the long end of the curve"
+  },
+  {
+   "label": "US 30Y mortgage rate",
+   "value": "7.25%",
+   "note": "Freddie Mac, 31 December, 2.19 points over the 10 year"
+  },
+  {
+   "label": "Gold",
+   "value": "$3,577.63/oz",
+   "note": "gold-api.com, early 1 January"
+  },
+  {
+   "label": "Silver",
+   "value": "$42.26/oz",
+   "note": "gold-api.com, early 1 January, a ratio of 84.7"
+  }
+ ],
+ "calendar": [
+  {
+   "day": "Friday 1 January",
+   "event": "New Year's Day: US, UK and euro area markets closed"
+  }
+ ],
+ "publishedAt": "2027-01-01T09:20:04.596Z",
+ "generatedBy": "claude (scheduled, no API key)"
+}
