@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "pipeline",
+   "status": "ok",
+   "detail": "update=success, deploy=success, submit=success",
+   "ranAt": "2027-01-01T10:54:21.073Z"
+  },
+  {
    "job": "indexnow",
    "status": "ok",
    "detail": "submitted 166 urls, HTTP 200",
@@ -233,12 +239,6 @@
    "status": "skipped",
    "detail": "No MAILERLITE_API_KEY configured. The brief was built but not mailed.",
    "ranAt": "2026-12-31T06:37:33.827Z"
-  },
-  {
-   "job": "generate-daily-brief",
-   "status": "skipped",
-   "detail": "A brief for 2026-12-31 already exists.",
-   "ranAt": "2026-12-31T06:37:33.770Z"
   }
  ]
 }
