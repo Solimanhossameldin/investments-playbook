@@ -1,6 +1,12 @@
 {
  "runs": [
   {
+   "job": "indexnow",
+   "status": "ok",
+   "detail": "submitted 166 urls, HTTP 200",
+   "ranAt": "2027-01-02T01:57:17.062Z"
+  },
+  {
    "job": "mail-audit",
    "status": "skipped",
    "detail": "no api key",
@@ -233,12 +239,6 @@
    "status": "skipped",
    "detail": "no api key",
    "ranAt": "2026-12-31T10:31:00.110Z"
-  },
-  {
-   "job": "mail-daily-brief",
-   "status": "skipped",
-   "detail": "No MAILERLITE_API_KEY configured. The brief was built but not mailed.",
-   "ranAt": "2026-12-31T10:31:00.043Z"
   }
  ]
 }
