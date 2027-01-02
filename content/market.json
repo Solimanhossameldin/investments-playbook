@@ -1,5 +1,5 @@
 {
- "asOf": "2027-01-01T10:53:32.754Z",
+ "asOf": "2027-01-02T01:56:48.153Z",
  "quotes": [
   {
    "symbol": "us-2y",
@@ -14,7 +14,7 @@
    "asOf": "2026-12-30T00:00:00.000Z",
    "order": 1,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "us-10y",
@@ -29,7 +29,7 @@
    "asOf": "2026-12-30T00:00:00.000Z",
    "order": 2,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "us-30y",
@@ -44,7 +44,7 @@
    "asOf": "2026-12-30T00:00:00.000Z",
    "order": 3,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "us-10y-real",
@@ -59,7 +59,7 @@
    "asOf": "2026-12-30T00:00:00.000Z",
    "order": 4,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "breakeven-10y",
@@ -74,7 +74,7 @@
    "asOf": "2026-12-31T00:00:00.000Z",
    "order": 5,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "us-30y-mortgage",
@@ -89,7 +89,7 @@
    "asOf": "2026-12-31T00:00:00.000Z",
    "order": 6,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "us-cpi",
@@ -104,7 +104,7 @@
    "asOf": "2026-11-01T00:00:00.000Z",
    "order": 7,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "xau",
@@ -116,10 +116,10 @@
    "unit": "USD/oz",
    "source": "gold-api.com",
    "sourceUrl": "https://api.gold-api.com",
-   "asOf": "2027-01-01T10:53:29Z",
+   "asOf": "2027-01-02T01:56:30Z",
    "order": 30,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "xag",
@@ -131,10 +131,10 @@
    "unit": "USD/oz",
    "source": "gold-api.com",
    "sourceUrl": "https://api.gold-api.com",
-   "asOf": "2027-01-01T10:53:28Z",
+   "asOf": "2027-01-02T01:56:29Z",
    "order": 31,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "wti",
@@ -149,52 +149,52 @@
    "asOf": "2026-12-29T00:00:00.000Z",
    "order": 32,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "usd-eur",
    "label": "USD / EUR",
    "category": "fx",
-   "value": 0.9459,
+   "value": 0.9468,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2027-01-01T00:02:31.000Z",
+   "asOf": "2027-01-02T00:02:31.000Z",
    "order": 40,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "usd-gbp",
    "label": "USD / GBP",
    "category": "fx",
-   "value": 0.7877,
+   "value": 0.7881,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2027-01-01T00:02:31.000Z",
+   "asOf": "2027-01-02T00:02:31.000Z",
    "order": 41,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "usd-jpy",
    "label": "USD / JPY",
    "category": "fx",
-   "value": 162.7385,
+   "value": 162.8107,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2027-01-01T00:02:31.000Z",
+   "asOf": "2027-01-02T00:02:31.000Z",
    "order": 42,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "usd-aed",
@@ -206,40 +206,40 @@
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2027-01-01T00:02:31.000Z",
+   "asOf": "2027-01-02T00:02:31.000Z",
    "order": 43,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "usd-chf",
    "label": "USD / CHF",
    "category": "fx",
-   "value": 0.8725,
+   "value": 0.8731,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2027-01-01T00:02:31.000Z",
+   "asOf": "2027-01-02T00:02:31.000Z",
    "order": 44,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "usd-inr",
    "label": "USD / INR",
    "category": "fx",
-   "value": 93.6271,
+   "value": 93.6717,
    "changePct": null,
    "changeAbs": null,
    "unit": "",
    "source": "ExchangeRate-API",
    "sourceUrl": "https://www.exchangerate-api.com",
-   "asOf": "2027-01-01T00:02:31.000Z",
+   "asOf": "2027-01-02T00:02:31.000Z",
    "order": 45,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "dxy-broad",
@@ -254,37 +254,37 @@
    "asOf": "2026-12-24T00:00:00.000Z",
    "order": 46,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "btc-usd",
    "label": "Bitcoin",
    "category": "crypto",
-   "value": 49461.4,
-   "changeAbs": 130.4,
-   "changePct": 0.26,
+   "value": 47126.5,
+   "changeAbs": -194.6,
+   "changePct": -0.41,
    "unit": "USD",
    "source": "Kraken",
    "sourceUrl": "https://www.kraken.com",
-   "asOf": "2027-01-01T10:53:32.224Z",
+   "asOf": "2027-01-02T01:56:47.536Z",
    "order": 50,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   },
   {
    "symbol": "eth-usd",
    "label": "Ethereum",
    "category": "crypto",
-   "value": 1615.37,
-   "changeAbs": 17.88,
-   "changePct": 1.12,
+   "value": 1545.85,
+   "changeAbs": -2.75,
+   "changePct": -0.18,
    "unit": "USD",
    "source": "Kraken",
    "sourceUrl": "https://www.kraken.com",
-   "asOf": "2027-01-01T10:53:32.224Z",
+   "asOf": "2027-01-02T01:56:47.535Z",
    "order": 51,
    "stale": false,
-   "fetched_at": "2027-01-01T10:53:32.753Z"
+   "fetched_at": "2027-01-02T01:56:48.153Z"
   }
  ]
 }
