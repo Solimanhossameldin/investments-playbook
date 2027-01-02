@@ -4,6 +4,12 @@
    "job": "fetch-wire",
    "status": "ok",
    "detail": "37 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
+   "ranAt": "2027-01-02T00:56:10.361Z"
+  },
+  {
+   "job": "fetch-wire",
+   "status": "ok",
+   "detail": "37 items from 7 of 7 feeds. Withdrawn, still asked: treasury, imf, uae-cb, dubai-media, wam",
    "ranAt": "2027-01-01T19:30:28.259Z"
   },
   {
@@ -233,12 +239,6 @@
    "status": "ok",
    "detail": "update=success, deploy=success, submit=success",
    "ranAt": "2026-12-31T06:38:54.218Z"
-  },
-  {
-   "job": "indexnow",
-   "status": "ok",
-   "detail": "submitted 165 urls, HTTP 200",
-   "ranAt": "2026-12-31T06:38:22.925Z"
   }
  ]
 }
